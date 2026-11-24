@@ -644,6 +644,21 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "Dallas Parks and Recreation runs an annual teen pass program (ages 13-17) giving free access to museums and city attractions as part of a mayoral safety initiative \u2014 an active municipal teen-engagement structure in Leo's Municipalities vertical that NOMO could plug into for both GTM distribution and reward fulfillment."
   },
+  "city of dallas parks and recreation (teen all-access pass)": {
+    "category": "Municipality",
+    "confidence": "medium",
+    "first_rejected": "2026-11-24",
+    "last_rejected": "2026-11-24",
+    "last_shown": null,
+    "name": "City of Dallas Parks and Recreation (Teen All-Access Pass)",
+    "reason": "Duplicate of the more detailed 'Mayor's Summer of Safety' Dallas entry covering the same program.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.jfk.org/event/dallas-teen-all-access-pass-2/",
+    "suggested_type": "GTM partner prospect",
+    "why_fits": "Dallas Park and Recreation runs a multi-partner Teen All-Access Pass offering teens 13-17 free activities citywide as part of a mayoral safety initiative, exemplifying the kind of municipal decision-maker relationship NOMO's Municipalities GTM vertical targets."
+  },
   "city of dallas teen all access pass (dallas park & recreation)": {
     "category": "City teen pass / museum & attraction access",
     "confidence": "medium",
@@ -853,6 +868,21 @@
     "source_url": "https://www.bousd.us/article/3071114",
     "suggested_type": "Competitor",
     "why_fits": "A school-focused mobile app being piloted by a school district specifically to reduce phone distractions during instructional time, competing directly for the same school partnership budgets NOMO targets."
+  },
+  "columbus museum of art": {
+    "category": "Museum admission",
+    "confidence": "medium",
+    "first_rejected": "2026-11-24",
+    "last_rejected": "2026-11-24",
+    "last_shown": null,
+    "name": "Columbus Museum of Art",
+    "reason": "Single-venue, narrower and less differentiated than stronger museum reward candidates already kept (Carnegie's 300+ museum network, CityPASS's multi-city bundle); redundant.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.columbusmuseum.org/newsroom/posts/columbus-museum-of-art-to-offer-free-admission-for-visitors-25-and-under",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "Launched free daily admission for visitors 25 and under plus a stipended Teen Arts Council, giving NOMO a realistic, teen/Gen-Z-fit museum reward partner distinct from its current Fever/GetYourGuide museum offerings."
   },
   "culture pass (nyc public libraries)": {
     "category": "Museum/cultural venue free-admission network",
@@ -1410,19 +1440,19 @@
     "why_fits": "Girl Scouts has been enlisted by Meta to sponsor a digital-wellbeing/leadership badge program reaching hundreds of thousands of youth, showing this trusted youth organization is already positioned as a channel for digital-habit education \u2014 a genuine gap for NOMO to approach directly rather than let competitors own the relationship."
   },
   "go city": {
-    "category": "City attraction pass / museum & experience tickets",
+    "category": "Multi-attraction city pass / experiences",
     "confidence": "medium",
     "first_rejected": "2026-08-05",
-    "last_rejected": "2026-11-05",
+    "last_rejected": "2026-11-24",
     "last_shown": "2026-08-07",
     "name": "Go City",
-    "reason": "Overlaps with existing GetYourGuide/Fever partners and with the stronger CityPASS candidate; generic, medium confidence.",
+    "reason": "Why_fits leans on a static Wikipedia company description with no fresh news hook, and region is listed too broadly as 'All' to ground a concrete comparison.",
     "region": "All",
-    "reject_count": 3,
+    "reject_count": 4,
     "shown_count": 1,
     "source_url": "https://en.wikipedia.org/wiki/Go_City",
     "suggested_type": "Rewards partner prospect",
-    "why_fits": "Go City provides bundled attraction and museum passes across 30+ global destinations with existing youth/student discount infrastructure (student pricing via UNiDAYS), making it a realistic tradeable-inventory partner fitting NOMO's museum-ticket/city-pass reward gap, complementary to existing GetYourGuide and Fever partnerships."
+    "why_fits": "The world's largest tourist-pass provider, bundling discounted museum, attraction, and city-experience tickets across 31 cities with 7.5M+ active users \u2014 a scalable, teen/Gen Z-relevant reward inventory (museum/attraction access) not currently in NOMO's partner roster, similar in spirit to GetYourGuide/Fever but untapped."
   },
   "go city (attraction passes)": {
     "category": "Multi-attraction city pass / travel experiences",
@@ -2609,6 +2639,21 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "Pop Warner is described as 'the largest national youth football, cheer and dance program that mandates scholastic standards,' with analysts flagging it as having 'potential product fit for education-focused bundles' and currently undergoing leadership transition that 'creates openings for enterprise-level partnerships, new technology deployments' \u2014 a large-roster, parent/coach-buyer organization not already named in NOMO's current GTM examples."
   },
+  "pottery barn teen (key rewards)": {
+    "category": "Teen lifestyle/merch loyalty brand",
+    "confidence": "medium",
+    "first_rejected": "2026-11-24",
+    "last_rejected": "2026-11-24",
+    "last_shown": null,
+    "name": "Pottery Barn Teen (Key Rewards)",
+    "reason": "Why_fits is vague ('exclusive benefits') without concrete tradeable reward specifics, and overlaps with already-covered apparel/lifestyle partners (Vans, Nike, Anti Social Social Club).",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://finance.yahoo.com/media-advertising/articles/pottery-barn-kids-pottery-barn-125500409.html",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "<cite index=\"27-3\">Pottery Barn Teen is a member of Williams-Sonoma, Inc. and participates in The Key Rewards, a free-to-join loyalty program that offers members exclusive benefits across the family of brands</cite>, with new holiday collaborations just announced, indicating an active, teen-focused brand with tradeable merch/reward inventory that fits NOMO's Gen Z reward catalog gap (home/lifestyle merch alongside existing apparel partners like Vans and Nike)."
+  },
   "qoria / linewize (qustodio parent app)": {
     "category": "School/EdTech digital wellbeing & filtering",
     "confidence": "medium",
@@ -2728,6 +2773,21 @@
     "source_url": "https://about.rogers.com/news-ideas/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time/",
     "suggested_type": "GTM partner prospect",
     "why_fits": "<cite index=\"48-3\">Rogers today announced Screen Break, a new, national program to help Canadian families address excessive screen use in youth</cite>, investing <cite index=\"48-9\">$50 million over five years into four program pillars including parental tools built into the MyRogers app</cite> \u2014 a strong proof point that telcos see value in youth screen-time initiatives, relevant to the US Telcos & MVNOs distribution vertical even though this instance is Canadian."
+  },
+  "rogers communications": {
+    "category": "Telco / youth screen-time school program",
+    "confidence": "medium",
+    "first_rejected": "2026-11-24",
+    "last_rejected": "2026-11-24",
+    "last_shown": null,
+    "name": "Rogers Communications",
+    "reason": "Region is 'Other' (Canada), weighted as exploratory-signal-only; not an actionable near-term GTM partner for NOMO's BR/US/UK focus.",
+    "region": "Other",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.nationalobserver.com/2026/01/08/news/rogers-spend-50m-address-excessive-screen-time-among-teens-tweens",
+    "suggested_type": "GTM partner prospect",
+    "why_fits": "Canadian telco launched a $50M national school program to address teen/tween screen time, bringing athletes into schools and funding youth organizations \u2014 a telco actively investing in the exact digital-wellness-in-schools space NOMO's Telco (Leo) and Education (Jo\u00e3o) GTM verticals target, useful as a distribution-partner pattern to replicate with US carriers."
   },
   "rogers communications (screen break initiative)": {
     "category": "Telco distribution / youth screen-time program",
@@ -3420,19 +3480,19 @@
     "why_fits": "Cigna's Foundation runs a multi-year, multi-million dollar Youth Mental Health grant program funding community organizations serving ages 5-18, signaling a large insurer actively seeking youth digital-wellness partners to fund \u2014 directly matching the insurance GTM vertical gap."
   },
   "the commons": {
-    "category": "School-focused distraction-limiting app (EdTech/district partnership)",
-    "confidence": "medium",
+    "category": "School phone/app-restriction EdTech",
+    "confidence": "high",
     "first_rejected": "2026-08-04",
-    "last_rejected": "2026-10-05",
+    "last_rejected": "2026-11-24",
     "last_shown": "2026-08-05",
     "name": "The Commons",
-    "reason": "Duplicate of the higher-confidence 'The Commons (The Commons, Inc.)' entry, which was kept instead.",
+    "reason": "Duplicate of 'The Commons App' candidate \u2014 same entity and source.",
     "region": "US",
-    "reject_count": 2,
+    "reject_count": 3,
     "shown_count": 1,
     "source_url": "https://www.wscuhsd.org/o/analy/article/3026572/",
     "suggested_type": "Competitor",
-    "why_fits": "<cite index=\"28-5\">Starting in the 2026-2027 school year, WSCUHSD is partnering with The Commons \u2014 a privacy-first app that helps students stay focused by limiting distracting apps during the school day</cite>, making it a direct competitor for the same 6-12 Education district partnerships NOMO is pursuing."
+    "why_fits": "WSCUHSD is partnering with The Commons, a privacy-first app that helps students stay focused by limiting distracting apps during the school day, directly competing for school district screen-time contracts tied to California's Phone-Free Schools Act."
   },
   "the commons (phone-free campus platform)": {
     "category": "School phone-free program / EdTech screen-time vendor",
@@ -3675,19 +3735,19 @@
     "why_fits": "<cite index=\"43-11\">A UnitedHealthcare initiative aims to serve one million students by 2026, funneling them to licensed therapists without parental work-hour disruptions</cite>, indicating a large insurer actively building student-focused digital wellness infrastructure \u2014 a strong fit for NOMO's insurance distribution vertical."
   },
   "unitedhealthcare (uhc rewards)": {
-    "category": "Health insurer wellness-incentive program",
+    "category": "Insurance / employer wellness incentive program",
     "confidence": "medium",
     "first_rejected": "2026-09-17",
-    "last_rejected": "2026-09-17",
+    "last_rejected": "2026-11-24",
     "last_shown": null,
     "name": "UnitedHealthcare (UHC Rewards)",
-    "reason": "Vague partnership motion beyond a generic wellness program, medium confidence",
+    "reason": "General adult/employer wellness incentive program, not teen/Gen Z-specific; extension to teens is speculative with no concrete evidence.",
     "region": "US",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
-    "source_url": "https://www.uhc.com/news-articles/benefits-and-coverage/incentive-rewards",
+    "source_url": "https://www.healthinquire.com/2026/09/industry-impact-insurance-companies.html",
     "suggested_type": "GTM partner prospect",
-    "why_fits": "UnitedHealthcare already runs a live points-for-healthy-activity rewards program where members earn incentives for goals like walking targets and choose how to redeem them, representing a concrete, currently-uncontacted insurer template NOMO could plug screen-time-reduction into as a new rewardable activity for its Insurance GTM vertical."
+    "why_fits": "Through programs like UHC Rewards, members can earn financial incentives deposited into an HSA for completing virtual health actions and tracking fitness goals via wearables, showing a major insurer already has gamified wellness-incentive infrastructure NOMO could extend into teen/family screen-time benefits."
   },
   "unleashed brands (urban air adventure park / kidhub app)": {
     "category": "Youth entertainment & experience vouchers",

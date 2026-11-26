@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-11-24T00:47:51.111378+00:00",
+  "last_success": "2026-11-26T22:18:51.895189+00:00",
   "seen_stories": {
     "00fd61c71a7f2e3b": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -21,6 +21,11 @@
       "first_seen": "2026-11-24",
       "headline": "Rhode Island AG sues TikTok over alleged addictive design and deceptive child-safety claims"
     },
+    "08e6b37caccf5577": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Abington schools are now discouraging screen use, but not banning it"
+    },
     "12a16ba12b5f3d73": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-19",
@@ -35,6 +40,11 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-24",
       "headline": "Ofcom publishes rapid assessment on age assurance to underpin UK's forthcoming under-16 social media ban"
+    },
+    "2987e29c78a118f1": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-11-26",
+      "headline": "Rhode Island becomes latest state to sue TikTok over child safety and data harms"
     },
     "2bae5fa4153bb5a9": {
       "entity_or_topic": "Litigation against major platforms",
@@ -76,6 +86,16 @@
       "first_seen": "2026-11-19",
       "headline": "Bipartisan push to ban teens from social media in New Zealand"
     },
+    "587faa39fba6eb94": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Screening, searching and confiscating powers in schools (UK phone-ban guidance)"
+    },
+    "7660bbb2a8661a29": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Indiana Sued Over Social Media Age Verification Law"
+    },
     "7a72249cc1b48488": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-19",
@@ -91,10 +111,20 @@
       "first_seen": "2026-11-16",
       "headline": "Loyalty industry newswire: big-brand consolidation, fintech rewards expansion, and new seed funding (Squeez, Points4Purpose)"
     },
+    "95fa89c67a5fc790": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Manitoba bans smart glasses and watches in classrooms"
+    },
     "972eecc716af8d03": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-11-24",
       "headline": "Bipartisan five-state coalition sues TikTok in state courts over harm to minors"
+    },
+    "9b8e178b7c5c7db3": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Australia passes law forcing internet platforms to take down harmful content"
     },
     "a161005fa996ff55": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -110,6 +140,11 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-12",
       "headline": "Google, TikTok and Meta Sue California Over New Social Media Law"
+    },
+    "b5a3835d5711369a": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "Under-16 social media ban: five tech giants still under investigation nearly a year on"
     },
     "bb652f55d4a97041": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -131,6 +166,16 @@
       "first_seen": "2026-11-16",
       "headline": "Internet trade group NetChoice sues New York over social media 'warning label' law"
     },
+    "c7eef478ff8ee6fa": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-11-26",
+      "headline": "Nine Illinois Residents Sue Meta, TikTok, Snapchat and YouTube Over Teen Addiction Design"
+    },
+    "e1f47374d450ee99": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-11-26",
+      "headline": "New Teen Social Media Addiction Lawsuit Filed as MDL Claims Pass 4,300"
+    },
     "e328dbd91e60bf45": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-11-16",
@@ -145,6 +190,11 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-19",
       "headline": "Italy Moves to Ban Social Media for Minors Under 13"
+    },
+    "f93fd5c55cc48224": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-11-26",
+      "headline": "NetChoice Sues Over NY Teen Social Media Restriction Law"
     },
     "fd02dcd19f4a0879": {
       "entity_or_topic": "Litigation against major platforms",

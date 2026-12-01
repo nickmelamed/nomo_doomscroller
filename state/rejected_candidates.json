@@ -4,12 +4,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-26",
     "last_rejected": "2026-11-26",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "#HalfTheStory",
     "reason": "Medium confidence; overlaps with Verizon (which funds its Phone-Free Fund) and the Boys & Girls Clubs youth-org vertical without sufficient differentiation.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://thrivecenter.georgetown.edu/digital-health/",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Runs the Teen Tech Council, a digital wellbeing and youth leadership initiative engaging high school students across New York State, and partners with Girls Inc. to deliver the CTRL digital wellness program across affiliate sites nationwide \u2014 a relationship-driven youth org network that mirrors the Faith-based & Youth Orgs / 6-12 Education verticals and is not yet in NOMO's GTM lineup."
@@ -179,21 +179,6 @@
     "suggested_type": "Competitor",
     "why_fits": "An actively updated (Nov 11, 2026) app-blocking tool explicitly marketing to students for study-focused blocking and running social-accountability challenges like 'No Scroll November', fitting the app-block/gamified competitor criteria."
   },
-  "aura": {
-    "category": "Digital Wellbeing / Family Safety Platform",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-03",
-    "name": "Aura",
-    "reason": "Core product is monitoring/data reporting, not gamified rewards; weak product overlap versus NOMO's core competitor bar.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.aura.com/reports/state-of-the-youth-2026-digital-wellbeing-index",
-    "suggested_type": "Competitor",
-    "why_fits": "Aura is positioning itself as a thought-leader and data authority on teen digital wellbeing, competing for the same school/family mindshare and potential EdTech/parent partnerships NOMO targets. <cite index=\"32-1\">This 2026 State of the Youth report introduces the Digital Wellbeing Index (DWI), showing how sleep, stress, and everyday phone habits shape kids' wellbeing</cite>, and its findings show <cite index=\"32-13,32-14\">more than 60% of 16\u201317-year-olds fall into the low digital wellbeing category, while among children ages 8\u201315, fewer than 40% fall into that range</cite> \u2014 the exact teen cohort NOMO serves, making Aura a competitor for attention, data credibility, and possibly school partnerships even though its core product is monitoring rather than gamified rewards."
-  },
   "ayso (american youth soccer organization)": {
     "category": "Youth Sports & Athletic Leagues",
     "confidence": "medium",
@@ -214,12 +199,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-26",
     "last_rejected": "2026-11-26",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "Back Market",
     "reason": "Medium confidence; device-discount bundling doesn't map cleanly to NOMO's tradeable reward inventory model.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://www.aol.com/articles/back-market-kicks-off-back-130000000.html",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "Back Market just launched new teen/student-facing brand bundling \u2014 partnering with Duolingo and Spotify (both already NOMO reward partners) to layer digital perks onto device purchases for back-to-school families \u2014 showing a live appetite for exactly the kind of tradeable, teen-relevant reward inventory (credits/discounts/gift perks) NOMO seeks, and not yet in NOMO's lineup."
@@ -284,21 +269,6 @@
     "suggested_type": "Competitor",
     "why_fits": "A fast-growing, VC/Shark-Tank-backed rival to the already-tracked Brick/Opal category, competing directly for the same Gen Z 'reduce screen time' mindshare and dollars. <cite index=\"44-5,44-6\">One company capitalizing on the trend is Bloom, the maker of a $39 device created by two college students in 2024. The stainless steel Bloom card is paired with an app that lets users choose which apps to block and during what time period.</cite>"
   },
-  "blue cross and blue shield of illinois (with national fitness campaign)": {
-    "category": "Insurance / school wellness distribution",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-03",
-    "name": "Blue Cross and Blue Shield of Illinois (with National Fitness Campaign)",
-    "reason": "Centers on fitness-court hardware/infrastructure funding, not digital wellness or screen-time; vague alignment to NOMO's product.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.bcbsil.com/newsroom/news-releases/2026/kewanee-schools-fitness-court",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "BCBSIL just partnered with a school district and National Fitness Campaign to fund digital wellness programming and free fitness infrastructure at a high school \u2014 a live example of the exact insurer + school wellness-benefit pattern NOMO's Insurance GTM vertical targets."
-  },
   "blue cross blue shield of illinois x national fitness campaign (school wellness)": {
     "category": "Insurance + school wellness program",
     "confidence": "medium",
@@ -328,21 +298,6 @@
     "source_url": "https://www.ahip.org/news/articles/health-insurance-providers-actions-concerning-mental-health",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Blue Shield's BlueSky division already runs a teen-focused digital engagement initiative with a youth nonprofit, showing insurers are actively building teen digital-wellness programs \u2014 a genuine gap where NOMO could slot in as the behavior-change/rewards layer."
-  },
-  "blue365 (blue cross blue shield member wellness discount marketplace)": {
-    "category": "Insurance / employer-benefit wellness marketplace",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-03",
-    "name": "Blue365 (Blue Cross Blue Shield member wellness discount marketplace)",
-    "reason": "Redundant with the Oscar Unlocks insurance-vertical candidate; less concrete product analog.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://ilhealthagents.com/carriers/bluecross-blueshield-illinois/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "BCBS's Blue365 program already distributes health and wellness discounts/perks to millions of covered members and families, offering a ready-made digital-wellness distribution channel that fits the Insurance GTM vertical's need for a wellness-platform tie-in without requiring a net-new benefit build."
   },
   "boost mobile": {
     "category": "US MVNO with teen-focused plans & parental controls",
@@ -465,19 +420,19 @@
     "why_fits": "A fast-growing indie screen-time app that visually gamifies reduced scrolling \u2014 a decaying 'brain' mascot rewards users for staying off distracting apps, directly overlapping with NOMO's core gamification/reward mechanic for reduced social media use."
   },
   "brainwin": {
-    "category": "Gamified app blocker",
+    "category": "Gamified app blocker / earn-back screen time",
     "confidence": "medium",
     "first_rejected": "2026-10-05",
-    "last_rejected": "2026-11-16",
+    "last_rejected": "2026-12-01",
     "last_shown": "2026-10-12",
     "name": "BrainWin",
-    "reason": "Gamified app-blocker heavily overlaps with already-tracked competitors like Forest/ScreenZen; medium confidence with no standout differentiation.",
+    "reason": "Generic gamified app-blocker launch with no traction data; too similar to other blockers already covered (Island, Zenera, The Commons App) without a differentiated hook.",
     "region": "US",
-    "reject_count": 2,
+    "reject_count": 3,
     "shown_count": 1,
-    "source_url": "https://www.financialcontent.com/article/abnewswire-2026-9-25-brainwin-launches-gamified-app-blocker-that-lets-iphone-users-earn-screen-time-through-healthy-habits-tracker",
+    "source_url": "https://lifestyle.middletownlifemagazine.com/story/710994/brainwin-launches-gamified-app-blocker-that-lets-iphone-users-earn-screen-time-through-healthy-habits-tracker/",
     "suggested_type": "Competitor",
-    "why_fits": "A newer gamified iPhone app blocker that locks distracting apps until users earn 'brain points' back by completing healthy real-life tasks like walking or reading, directly competing in the gamify-reduced-screen-time category alongside Forest/ScreenZen-style tools."
+    "why_fits": "A newly launched iPhone app that blocks distracting apps until users earn access back by completing healthy real-life tasks, directly competing in the reward-for-behavior screen-time space."
   },
   "bucktime": {
     "category": "Screen-time reward app",
@@ -659,21 +614,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "A city-run program giving teens free access to a network of local attractions (zoo, arboretum, museums, entertainment venues) as part of a municipal youth-safety initiative \u2014 a ready-made model for NOMO's Municipalities GTM vertical (owned by Leo) and a potential distribution/reward-sourcing partner."
   },
-  "city of dallas parks & recreation department": {
-    "category": "Municipality",
-    "confidence": "high",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-08-31",
-    "name": "City of Dallas Parks & Recreation Department",
-    "reason": "Duplicate of the City of Dallas Teen All-Access Pass candidate already included.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.cbsnews.com/texas/news/dallas-texas-teen-all-access-pass-6-29-2026/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Dallas Parks and Recreation runs a 'wildly successful' Teen All-Access Pass giving thousands of local teens free access to attractions through cultural and recreational partnerships, mirroring exactly the municipality-led teen engagement model NOMO's GTM vertical targets and offering a ready template for a co-branded rewards integration."
-  },
   "city of dallas parks and recreation (teen all-access pass / summer of safety)": {
     "category": "Municipality youth engagement program",
     "confidence": "medium",
@@ -694,12 +634,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-24",
     "last_rejected": "2026-11-24",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "City of Dallas Parks and Recreation (Teen All-Access Pass)",
     "reason": "Duplicate of the more detailed 'Mayor's Summer of Safety' Dallas entry covering the same program.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://www.jfk.org/event/dallas-teen-all-access-pass-2/",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Dallas Park and Recreation runs a multi-partner Teen All-Access Pass offering teens 13-17 free activities citywide as part of a mayoral safety initiative, exemplifying the kind of municipal decision-maker relationship NOMO's Municipalities GTM vertical targets."
@@ -724,12 +664,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-09",
     "last_rejected": "2026-11-09",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "City of Dallas Teen All-Access Pass",
     "reason": "Duplicate of the Dallas Teen Pass program, kept as a Rewards partner prospect instead of this GTM framing.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://www.cbsnews.com/texas/news/dallas-texas-teen-all-access-pass-6-29-2026/",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Dallas Park and Recreation's teen pass program gives 13-17 year olds free access to cultural, recreational and entertainment venues via partnerships with local organizations \u2014 a model municipal youth-wellness initiative that fits NOMO's Municipalities GTM vertical and could be approached directly for a city-level rewards/engagement tie-in."
@@ -829,12 +769,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-26",
     "last_rejected": "2026-11-26",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "CityPASS (Boston CityPASS / City Pass Inc.)",
     "reason": "Duplicate of the stronger, higher-confidence CityPASS entry already kept.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://media.citypass.com/media-room/news/explore-the-museum-of-fine-arts-boston-with-the-bostoncitypass-ticket",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "<cite index=\"22-1,22-5\">The Museum of Fine Arts, Boston joined the Boston CityPASS program in March, and CityPASS ticket holders can now experience art from around the world along with three other top Boston attractions using one discounted mobile ticket</cite> \u2014 exactly the tradeable museum/city-pass inventory NOMO already uses (Fever, GetYourGuide) and fits the 'museum tickets, city greenpasses' reward criteria."
@@ -859,12 +799,12 @@
     "confidence": "medium",
     "first_rejected": "2026-11-26",
     "last_rejected": "2026-11-26",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "CityPASS (Boston)",
     "reason": "Duplicate of the stronger, higher-confidence CityPASS entry already kept.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://www.citybuzz.co/2026/04/14/museum-of-fine-arts-boston-joins-citypass-program-expanding-cultural-access-for-visitors/",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "CityPASS bundles discounted, tradeable admission to multiple top city attractions (museums, aquariums, observation decks) into a single mobile ticket \u2014 directly analogous to NOMO's existing Fever/GetYourGuide museum-and-experience rewards and a scalable multi-city inventory source NOMO doesn't yet have."
@@ -943,6 +883,21 @@
     "source_url": "https://www.bousd.us/article/3071114",
     "suggested_type": "Competitor",
     "why_fits": "A school-focused mobile app being piloted by a school district specifically to reduce phone distractions during instructional time, competing directly for the same school partnership budgets NOMO targets."
+  },
+  "collegiate mobile": {
+    "category": "US Telcos & MVNOs",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "Collegiate Mobile",
+    "reason": "Generic college-identity affinity MVNO, not teen- or wellness-specific; weaker fit than Rebel Telecom/Radiant Mobile which have explicit teen digital-wellness angles.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://thecollegeinvestor.com/78992/collegiate-mobile-review/",
+    "suggested_type": "GTM partner prospect",
+    "why_fits": "<cite index=\"31-3\">Collegiate Mobile is a U.S.-based mobile virtual network operator geared for college students, alumni, and sports fans looking for affordable wireless service and a way to express their school spirit</cite>, with <cite index=\"31-4\">an approach that leans into identity by allowing users to support their favorite schools through their phone plan</cite>. As a new (2025-founded) MVNO explicitly built around student/school identity, it is a genuine distribution-partner gap in the US Telcos & MVNOs vertical that goes beyond generic carriers already considered."
   },
   "columbus museum of art": {
     "category": "Museum admission",
@@ -1184,21 +1139,6 @@
     "suggested_type": "Rewards partner prospect",
     "why_fits": "Dave & Buster's was just added as a new partner in Dallas's Teen All-Access Pass program alongside Dallas Love Field and the State Fair of Texas, showing it is actively building teen-access partnerships. Arcade/game-credit experiences are a genuine gap versus NOMO's current lineup of concerts, sports tickets, and apparel, and as a national chain it offers realistic, scalable tradeable inventory (game cards/credits) for a teen audience."
   },
-  "dave & buster's (via city of dallas teen all-access pass)": {
-    "category": "Entertainment / arcade experiences",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-08-31",
-    "name": "Dave & Buster's (via City of Dallas Teen All-Access Pass)",
-    "reason": "Duplicate of the Dave & Buster's candidate already included.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.cbsnews.com/texas/news/dallas-texas-teen-all-access-pass-6-29-2026/",
-    "suggested_type": "Rewards partner prospect",
-    "why_fits": "Dave & Buster's was just added as a new 2026 partner in a city-run teen rewards pass program, showing appetite for teen-facing experiential reward partnerships with tradeable game/entertainment credits similar to NOMO's existing McDonald's-style perks."
-  },
   "dayo": {
     "category": "Screen-time reward app with brand-funded cash/gift-card payouts for teens",
     "confidence": "high",
@@ -1288,21 +1228,6 @@
     "source_url": "https://www.devon.gov.uk/news/councillors-endorse-principle-of-smartphone-ban-in-schools/?amp=1",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Devon councillors have formally endorsed a countywide student smartphone ban and are backing the Smartphone Free Childhood campaign, signaling an active local-government buyer for student digital-wellbeing solutions. <cite index=\"53-1,53-4\">A countywide ban on student smartphone use during the school day from the start of the next academic year in September 2026 has moved a step closer... The County Council will support the Smartphone Free Childhood (SFC) campaign and will aim to carry out a consultation before the start of the Spring Term.</cite>"
-  },
-  "digital virgo": {
-    "category": "US Telcos & MVNOs \u2014 Distribution Partner",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-07",
-    "name": "Digital Virgo",
-    "reason": "Distribution vendor/enabler rather than an actual telco partner target; indirect fit, superseded by stronger direct-carrier candidates (Verizon).",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.advanced-television.com/2026/06/10/sandbox-launches-focus-in-canada-romania-spain/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Digital Virgo just expanded its telco direct-carrier-billing distribution model, launching Sandbox Group's cognitive-wellness app Focus across new markets \u2014 proving a repeatable playbook for embedding a teen/wellness app directly into carrier ecosystems, exactly the distribution motion Leo's Telco/MVNO vertical needs."
   },
   "doomfree": {
     "category": "Screen-time/habit-gamification app",
@@ -1439,6 +1364,21 @@
     "suggested_type": "Competitor",
     "why_fits": "Positioned for group accountability and popular with students, combining timers, tracking and community study features in a social format similar to NOMO's social accountability and leaderboard mechanics."
   },
+  "focusflow": {
+    "category": "Task-based screen-time unlock app",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "FocusFlow",
+    "reason": "Single-student-built niche app with no meaningful scale or traction; too marginal to track as a competitive signal.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.thelantern.com/2026/11/ohio-state-student-builds-app-that-makes-users-earn-screen-time/",
+    "suggested_type": "Competitor",
+    "why_fits": "<cite index=\"1-5\">FocusFlow, a free iPhone app available on the App Store, locks distracting apps until users complete tasks and provide photo evidence of their work</cite>, and <cite index=\"1-11\">its creator had tried ScreenZen, BePresent and Apple's built-in screen time controls before switching to FocusFlow</cite>, placing it squarely in the reward-for-reduced-screen-time competitive set among students."
+  },
   "foot locker flx rewards": {
     "category": "Sneaker/apparel loyalty exclusive access",
     "confidence": "medium",
@@ -1544,21 +1484,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "A major insurer making its first leaguewide youth/young-audience sports investment (Unrivaled basketball), pairing sponsorship with school outreach and a season-long creator program \u2014 signals insurer appetite for teen-facing, school-adjacent digital engagement, a genuine gap versus NOMO's current empty GTM/implementation partner roster in the Insurance vertical."
   },
-  "girl scouts of the usa": {
-    "category": "Faith-based & Youth Orgs",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-10",
-    "name": "Girl Scouts of the USA",
-    "reason": "Why-fits centers on a competitor's (Meta's) existing relationship rather than a clear open opportunity for NOMO; weaker direct fit.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://idahobusinessreview.com/2026/05/14/meta-google-childrens-brands-screen-time-lessons/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Girl Scouts has been enlisted by Meta to sponsor a digital-wellbeing/leadership badge program reaching hundreds of thousands of youth, showing this trusted youth organization is already positioned as a channel for digital-habit education \u2014 a genuine gap for NOMO to approach directly rather than let competitors own the relationship."
-  },
   "go city": {
     "category": "Multi-attraction city pass / experiences",
     "confidence": "medium",
@@ -1603,21 +1528,6 @@
     "source_url": "https://www.moma.org/visit/discounts#free-admission",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "Operates bundled city attraction passes (e.g., New York Explorer Pass, C3 CityPASS covering museums and landmarks) that function like tradeable 'city green pass' reward inventory \u2014 fitting the museum-ticket/city-pass category NOMO is seeking and not currently represented in its partner roster."
-  },
-  "go city (citypass)": {
-    "category": "City attraction / museum pass inventory",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-08-31",
-    "name": "Go City (CityPASS)",
-    "reason": "Too similar to existing partner Fever (museum/attraction tickets); not a genuine new inventory gap.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://visitdenver.com/things-to-do/attractions/attraction-pass/",
-    "suggested_type": "Rewards partner prospect",
-    "why_fits": "Go City/CityPASS sells bundled multi-attraction city passes (museums, tours, experiences) with youth pricing across major US cities like Denver \u2014 filling the same \"museum tickets, city green passes\" reward gap NOMO already targets via Fever, but with broader city-pass inventory not yet in NOMO's lineup."
   },
   "go city (citypass-style multi-attraction pass)": {
     "category": "Travel / City Attraction Passes",
@@ -1693,6 +1603,21 @@
     "source_url": "https://digitaldetoxchallenge.org/",
     "suggested_type": "Competitor",
     "why_fits": "A foundation-run program that pays students (7th\u20139th graders) cash for giving up smartphones/social media through a school year \u2014 a direct, if lower-tech, rival model to NOMO's reward-for-screen-time-reduction value proposition targeting the same teen demographic."
+  },
+  "greater manchester combined authority (mayor's office)": {
+    "category": "Municipality / youth engagement",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "Greater Manchester Combined Authority (Mayor's Office)",
+    "reason": "Why_fits describes a generic youth-confidence campaign with no clear tie to screen-time, rewards, or phone-use policy; too vague to ground a GTM fit.",
+    "region": "UK",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://wigantoday.net/business/young-reporters-grab-the-mic-on-a-giant-manchester-screen-9370347",
+    "suggested_type": "GTM partner prospect",
+    "why_fits": "The Greater Manchester Mayor's office just backed a new youth-facing confidence and engagement campaign in direct response to a national youth review, showing an active, well-funded municipal body investing in youth programming in the same UK market where NOMO's CEO is already shaping policy \u2014 a genuine gap versus NOMO's current empty GTM/implementation partner roster."
   },
   "greater philadelphia cultural alliance (stamp pass)": {
     "category": "Teen museum/attraction pass network",
@@ -1828,21 +1753,6 @@
     "source_url": "https://www.womanmagazine.com/henrico-county-public-schools-introduce-screen-time-limits-and-digital-wellness-initiatives/",
     "suggested_type": "GTM partner prospect",
     "why_fits": "HCPS just rolled out structured digital-wellness guidance with <cite index=\"29-5\">structured screen time limits for elementary students... starting with just 15 minutes per day for Pre-K students and increasing incrementally up to 90 minutes for third through fifth graders</cite>, making it a live, structured-procurement district prospect for NOMO's direct education GTM motion."
-  },
-  "horry county schools": {
-    "category": "6\u201312 Education \u2014 district screen-time initiative",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-14",
-    "name": "Horry County Schools",
-    "reason": "Smaller-scale district initiative, redundant with stronger already-included state/district examples (LAUSD, NY, CA).",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.wmbfnews.com/2026/07/01/horry-county-schools-launches-new-screen-time-initiative/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Horry County Schools launched a new 'Protected Learning' initiative with grade-specific daily screen time guidelines in classrooms, showing an active district need for a screen-time management/rewards partner."
   },
   "illinois (sb 2427 bell-to-bell phone ban)": {
     "category": "State-level Education mandate",
@@ -2429,21 +2339,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "The nation's largest school district is implementing a new AI and screen-time policy for the 2026\u201327 school year, signaling active district-level investment in managing student screen exposure \u2014 a strong structured-procurement opening for NOMO's direct Education vertical GTM motion."
   },
-  "new york state (governor hochul / state schools)": {
-    "category": "State-level education/screen-time policy",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "New York State (Governor Hochul / state schools)",
-    "reason": "Redundant with the New York State Distraction-Free Schools mandate candidate already included.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://gothamist.com/news/gov-hochul-says-shes-open-to-limiting-screen-time-for-younger-students-in-ny-schools",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Gov. Hochul said she is open to imposing screen time limits in NY schools, building on the state's smartphone ban, and the state teachers union passed a resolution calling for eliminating one-to-one screen use through second grade \u2014 signaling a live state-level policy window for a screen-time solution partner."
-  },
   "new york state (governor's office / nysed - distraction-free schools policy)": {
     "category": "State government / Municipalities & States vertical",
     "confidence": "high",
@@ -2518,6 +2413,21 @@
     "source_url": "https://www.awayfortheday.org/latest-news/map-shows-us-states-with-school-phone-bans-in-2026",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Helps K-12 districts navigate and apply for new state phone-free-schools grants before deadlines, positioning it inside the exact wave of state cellphone-ban funding and procurement cycles that NOMO's Education vertical (Jo\u00e3o, Direct) targets for district-level partnerships."
+  },
+  "nyc culture pass": {
+    "category": "City-wide teen museum access pass",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "NYC Culture Pass",
+    "reason": "Redundant with STAMP Pass/CityPASS in the same city-wide teen museum-pass category; lower confidence and overlapping inventory.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://helpnewyork.com/nyc-library-summer-reading-culture-pass-2026-parents-free/",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "Culture Pass, run by Brooklyn Public Library, Queens Public Library, and NYPL, lets cardholders age 13 and older reserve free admission across more than 50 NYC museums, zoos, gardens, and cultural institutions. As a single integration point covering dozens of venues for teens, it mirrors the 'city green pass' style reward NOMO is seeking and isn't currently represented among NOMO's museum/experience partners."
   },
   "nyc culture pass (new york public library)": {
     "category": "City cultural-access pass program",
@@ -2689,12 +2599,12 @@
     "confidence": "medium",
     "first_rejected": "2026-10-12",
     "last_rejected": "2026-10-12",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "Pauso",
     "reason": "Generic blog-listicle sourcing; overlaps with already-tracked competitors (Opal, One Sec) without a distinct new signal.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://pauso.io/blog/best-screen-time-app-iphone-2026",
     "suggested_type": "Competitor",
     "why_fits": "Combines breathing-exercise awareness with bypass-proof iOS blocking, a newer entrant competing directly in the same screen-time-reduction category as Opal and One Sec."
@@ -2749,12 +2659,12 @@
     "confidence": "medium",
     "first_rejected": "2026-10-05",
     "last_rejected": "2026-11-16",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "PlayFund",
     "reason": "Near-duplicate of Island/Dayo/BuckTime earn-for-screen-time mechanic; medium confidence with no unique differentiator.",
     "region": "US",
     "reject_count": 4,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://play.google.com/store/apps/details?id=com.screenbank.app&hl=en_US",
     "suggested_type": "Competitor",
     "why_fits": "PlayFund gamifies reduced/earned screen time by having kids complete real-world activities to earn coins, track savings goals, and get weekly rewards \u2014 a close conceptual competitor to NOMO's challenge-and-reward model, aimed at a similar youth demographic."
@@ -2804,32 +2714,17 @@
     "suggested_type": "Rewards partner prospect",
     "why_fits": "<cite index=\"27-3\">Pottery Barn Teen is a member of Williams-Sonoma, Inc. and participates in The Key Rewards, a free-to-join loyalty program that offers members exclusive benefits across the family of brands</cite>, with new holiday collaborations just announced, indicating an active, teen-focused brand with tradeable merch/reward inventory that fits NOMO's Gen Z reward catalog gap (home/lifestyle merch alongside existing apparel partners like Vans and Nike)."
   },
-  "qoria / linewize (qustodio parent app)": {
-    "category": "School/EdTech digital wellbeing & filtering",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-10",
-    "name": "Qoria / Linewize (Qustodio Parent App)",
-    "reason": "Core product is filtering/parental-control, not gamified rewards; weak overlap with NOMO's mechanic and no strong fresh news hook.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.linewize.com/blog/three-digital-challenges-it-leaders-cant-afford-to-ignore",
-    "suggested_type": "Competitor",
-    "why_fits": "Qoria's Linewize/Qustodio suite is being pushed to districts for back-to-school 2026 as a family-engagement and digital-wellbeing tool bundled with filtering, directly competing for the same school-district budget and relationships NOMO targets via its 6-12 Education vertical."
-  },
   "rallee": {
     "category": "Gamified student wellness/activity app competing for school & sports-league partnerships",
     "confidence": "medium",
     "first_rejected": "2026-10-12",
     "last_rejected": "2026-10-12",
-    "last_shown": null,
+    "last_shown": "2026-12-01",
     "name": "Rallee",
     "reason": "Category mismatch \u2014 a physical-activity gamification app for schools, not a direct screen-time-reduction/social-media competitor; overlap with NOMO is GTM-channel only.",
     "region": "US",
     "reject_count": 1,
-    "shown_count": 0,
+    "shown_count": 1,
     "source_url": "https://www.phillytrib.com/news/the-learning-key/philly-school-district-expand-student-wellness-program-with-flyers-rallee-app/article_b8d15ab1-da94-4343-bbe4-f0287b74e5a0.html",
     "suggested_type": "Competitor",
     "why_fits": "Rallee is an app that partnered with the Philadelphia Flyers and the School District of Philadelphia to gamify physical activity across classrooms, reaching nearly 10,000 students in a pilot, which overlaps directly with NOMO's school-plus-sports-league GTM approach and could compete for the same district and league partnerships."
@@ -3014,21 +2909,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "Rogers just launched a five-year, $50M national program partnering with athletes to help youth balance screen time, validating the telco-as-distribution-partner thesis in NOMO's GTM plan (US Telcos & MVNOs vertical) and signaling carriers are actively funding teen screen-time initiatives."
   },
-  "rogers communications \u2013 \"screen break\" program": {
-    "category": "Telco / MVNO Youth Digital-Wellbeing Initiative",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "Rogers Communications \u2013 \"Screen Break\" Program",
-    "reason": "Canadian market outside NOMO's operating/priority regions; useful as inspiration only, not an actionable partner target.",
-    "region": "Other",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://finviz.com/news/270336/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Directly validates the US Telcos & MVNOs GTM thesis (Leo's vertical): a major carrier is now funding youth screen-time balance at scale. <cite index=\"38-1\">Rogers today announced Screen Break, a new, national program to help Canadian families address excessive screen use in youth</cite>, framed around <cite index=\"38-2\">\"connectivity brings us together... but excessive screen time is a real concern for our customers,\" said Tony Staffieri, President and CEO, Rogers</cite>. While Canadian (outside the priority BR/US/UK/AU regions), this is a strong proof point/comparable for pitching US telcos on embedded screen-time-reward offerings, or a direct outreach target for future expansion."
-  },
   "rogers communications \u2013 'screen break' program": {
     "category": "Telco youth digital-wellness initiative",
     "confidence": "medium",
@@ -3179,6 +3059,21 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "A rapidly growing national parent-and-educator coalition now active in 200+ districts across 33 states that successfully drove LAUSD's new screen-time policy and edtech contract review \u2014 exactly the kind of trusted, relationship-driven network that could open direct district procurement doors for NOMO as districts look for compliant, non-screen reward solutions."
   },
+  "screen challenge": {
+    "category": "Group leaderboard screen-time app",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "Screen Challenge",
+    "reason": "Lacks a real-world reward mechanism (bragging rights only) and has no traction data; redundant with stronger leaderboard-based competitors already covered.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://screenchallengebuddy.com/blog/screen-time-accountability-apps-with-friends",
+    "suggested_type": "Competitor",
+    "why_fits": "<cite index=\"61-9,61-10\">Screen Challenge focuses on group gamification, where the user with the lowest average screen time at the end of the week wins bragging rights</cite>, a direct social-accountability/leaderboard mechanic competing with NOMO's core model, surfaced in a recent (36-day-old) comparison alongside Opal and ScreenZen."
+  },
   "screen guardians": {
     "category": "K-12 digital wellness curriculum / school partnerships",
     "confidence": "medium",
@@ -3238,6 +3133,21 @@
     "source_url": "https://apps.apple.com/us/app/screen-free-time-less-is-more/id6767878864",
     "suggested_type": "Competitor",
     "why_fits": "A recently published teen-focused app where teens earn points for screen-free time and redeem them toward a parent-approved real-world reward, using badges, streaks, and goal-paths \u2014 a near-direct feature match to NOMO's core loop."
+  },
+  "screen-free time: less is more": {
+    "category": "Teen screen-time gamification/rewards app",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "Screen-Free Time: Less is More",
+    "reason": "App-store marketing copy only with no traction/scale evidence; redundant with stronger-evidenced competitors (Island, Zenera) already kept.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://apps.apple.com/us/app/screen-free-time-less-is-more/id6767878864",
+    "suggested_type": "Competitor",
+    "why_fits": "This app explicitly markets a model where teens 'earn points for time spent away from the screen, and put every point toward a reward you actually chose,' matching NOMO's challenge/points-for-offline-time mechanic."
   },
   "screen-free time: less is more (loyal foundry inc)": {
     "category": "Screen-time rewards/gamification app for teens",
@@ -3539,21 +3449,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "T-Mobile already runs a large-scale embedded distribution partnership with Boys & Girls Clubs of America providing free hotspots/internet to students, demonstrating exactly the distribution-at-scale, embedded-offering model NOMO's Telco/MVNO vertical is targeting, with an existing youth/education channel to extend into screen-time rewards."
   },
-  "t-mobile x boys & girls clubs of america (project 10million)": {
-    "category": "US Telco distribution + Youth Org hybrid",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "T-Mobile x Boys & Girls Clubs of America (Project 10Million)",
-    "reason": "Redundant with the standalone Boys & Girls Clubs of America candidate already included.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://www.businesswire.com/news/home/20240924626530/en/T-Mobile-Enhances-Project-10Million-Program-and-Announces-New-Partnership-with-Boys-Girls-Clubs-to-Boost-Digital-Access-for-Even-More-Students",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "T-Mobile's Project 10Million connectivity initiative recently expanded with a dedicated partnership with Boys & Girls Clubs of America to extend digital access to more students, showing T-Mobile is actively building distribution through youth-serving organizations \u2014 a double-fit gap spanning both the Telco/MVNO and Youth Org verticals that NOMO has not yet tapped."
-  },
   "tap (tech activity pact)": {
     "category": "Family screen-time agreement app",
     "confidence": "medium",
@@ -3570,19 +3465,19 @@
     "why_fits": "TAP is a newly launched app built around collaborative family media plans for tweens/teens (ages 9-17), positioning itself against enforcement-only screen time apps \u2014 a direct overlap with NOMO's teen behavior-change space and a potential EdTech/family-market competitor."
   },
   "tap: tech activity pact": {
-    "category": "Gamified screen-time accountability app",
+    "category": "Screen-time accountability/rewards app for teens",
     "confidence": "medium",
     "first_rejected": "2026-09-03",
-    "last_rejected": "2026-10-22",
+    "last_rejected": "2026-12-01",
     "last_shown": "2026-09-24",
     "name": "TAP: Tech Activity Pact",
-    "reason": "Family screen-time streak app overlapping with already-kept BePresent/Habit Doom competitors; medium confidence, no standout differentiator.",
+    "reason": "Early-stage app description with no traction or scale evidence; marginal beyond a generic screen-time-rewards concept.",
     "region": "US",
-    "reject_count": 2,
+    "reject_count": 3,
     "shown_count": 1,
     "source_url": "https://apps.apple.com/app/id6759011242",
     "suggested_type": "Competitor",
-    "why_fits": "A teen/family screen-time app built around accountability check-ins and streaks where consistent follow-through builds a family streak and parents can send bonus rewards for effort, closely mirroring NOMO's social-accountability-and-rewards mechanic for reducing screen time."
+    "why_fits": "A new screen-time app explicitly targeting tweens/teens that lets teens negotiate screen rules with parents and earn 'bonus rewards for effort,' overlapping with NOMO's social-accountability and reward mechanics for a teen audience."
   },
   "tdf (tickets for teens)": {
     "category": "Live entertainment / museum tickets for teens",
@@ -3598,6 +3493,21 @@
     "source_url": "https://tft.tdf.org/",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "Theatre Development Fund runs a city-backed program giving NYC high schoolers free/low-cost Broadway, Off-Broadway, and museum tickets \u2014 a tradeable, teen-specific reward inventory analogous to NOMO's existing Fever/Ticketmaster partners, and newly expanded in summer 2026 with the NYC Mayor's office."
+  },
+  "tdf tickets for teens": {
+    "category": "Teen cultural/museum access pass program",
+    "confidence": "medium",
+    "first_rejected": "2026-12-01",
+    "last_rejected": "2026-12-01",
+    "last_shown": null,
+    "name": "TDF Tickets for Teens",
+    "reason": "Redundant with STAMP Pass/CityPASS in the same city-wide teen museum-pass category; lower confidence and thinner detail.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://tft.tdf.org/offers",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "A teen membership program offering free admission across many museums, zoos, and gardens, described by its own site as 'free museum and library admissions for Tickets for Teens members,' giving NOMO a single bulk-inventory partner for museum-ticket-style rewards not currently in its lineup."
   },
   "tdf tickets for teens (nyc mayor's office / dept of cultural affairs)": {
     "category": "City-backed teen culture/museum ticket program",
@@ -3809,21 +3719,6 @@
     "suggested_type": "Rewards partner prospect",
     "why_fits": "TDF's Tickets for Teens program gives members free admission to numerous NYC museums, zoos, gardens and cultural institutions on a rotating basis, filling the 'museum ticket / city pass' reward-inventory gap more deeply than NOMO's current Fever listing, with a teen-specific membership card model ready-made for integration."
   },
-  "tiktok (screen time rewards/badges feature)": {
-    "category": "In-app gamified screen-time reduction rewards",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": "2026-09-28",
-    "name": "TikTok (Screen Time Rewards/Badges feature)",
-    "reason": "Duplicate of the TikTok Well-being badges candidate already included.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.euronews.com/2025/11/19/tiktok-adds-digital-well-being-features-to-help-teens-manage-screen-time-and-limit-doomscr",
-    "suggested_type": "Competitor",
-    "why_fits": "TikTok added badges and rewards for teens who avoid the app at night, stay within daily limits, and encourage others to participate \u2014 a direct gamification of reduced-usage behavior aimed at the same teen demographic NOMO targets."
-  },
   "tiktok well-being rewards (badges for screen-time limits)": {
     "category": "In-app screen-time gamification feature",
     "confidence": "medium",
@@ -3885,19 +3780,19 @@
     "why_fits": "Topgolf has an active, nationwide track record of structured teen/youth discount programs (e.g., $20 off gameplay for First Tee alumni, $5 junior bay access with Youth on Course) showing it is realistic and willing to deal with teen-focused partners \u2014 filling a real-world 'active experience' reward gap NOMO's current lineup (concerts, museums, apparel) doesn't cover."
   },
   "truce family": {
-    "category": "Device/app management for schools & families",
+    "category": "School/family phone-management app",
     "confidence": "medium",
     "first_rejected": "2026-10-08",
-    "last_rejected": "2026-10-08",
+    "last_rejected": "2026-12-01",
     "last_shown": null,
     "name": "TRUCE Family",
-    "reason": "Overlaps with other school device-management/compliance tools; redundant with NuKase's stronger, quantified evidence.",
+    "reason": "Overlaps with The Commons App in the same school phone-ban category; weaker confidence and less concrete evidence, making it redundant once Commons App is kept.",
     "region": "US",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
     "source_url": "https://www.lancsd.org/Departments/Pupil-Safety-and-Attendance/TRUCE-App/index.html",
     "suggested_type": "Competitor",
-    "why_fits": "District-partnered app for managing device use, directly competing for school EdTech partnerships in NOMO's core vertical, as seen with Lancaster School District: \"we are introducing a new partnership with TRUCE FAMILY, a mobile app that will create and maintain distraction-free classrooms.\""
+    "why_fits": "TRUCE Family is being rolled out as a school-district partnership app that automatically enforces phone-free school rules and extends into family device management, competing for the same school-district adoption and accountability use-case NOMO targets."
   },
   "uk department for science innovation & technology (under-16 social media ban rollout)": {
     "category": "National government digital-wellbeing policy implementation",
@@ -4229,21 +4124,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "Vodafone Foundation partners with Save the Children on a Europe-wide digital wellbeing and resilience program for 9-16 year olds and has launched teen-facing 'screen-free adventures' campaigns, indicating appetite for exactly the kind of distribution/embedded-offering partnership in NOMO's Telco vertical."
   },
-  "wandrlust": {
-    "category": "Gamified offline-time / rewards app",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "WandrLust",
-    "reason": "Low-quality/unclear sourcing (crypto news outlet), non-core region, redundant with stronger already-kept reward-for-offline-time competitors.",
-    "region": "Other",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://cryptodaily.co.uk/2026/03/wandrlust-launches-ai-powered-app-that-pays-you-to-put-your-phone-down",
-    "suggested_type": "Competitor",
-    "why_fits": "WandrLust launched an AI-powered app explicitly built to pay users for putting their phone down and spending time outdoors, framing itself around a 'presence economy' reward model that overlaps directly with NOMO's core value proposition."
-  },
   "wandrlust (gary the guide)": {
     "category": "AI-powered app rewarding offline/outdoor time",
     "confidence": "medium",
@@ -4469,21 +4349,6 @@
     "suggested_type": "GTM partner prospect",
     "why_fits": "A YMCA-run family program developed with Seattle Children's Hospital that explicitly targets reduced screen time and healthier habits, showing a concrete, health-system-backed entry point within the Youth Orgs vertical distinct from generic YMCA mentions."
   },
-  "ymca of greater toronto / ymca (national screen-balance partner)": {
-    "category": "Faith-based & Youth Orgs",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "YMCA of Greater Toronto / YMCA (national screen-balance partner)",
-    "reason": "Redundant with the YMCA Europe candidate; Canada is a non-priority region.",
-    "region": "Other",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://finviz.com/news/270336/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "YMCA was named the first national grant partner in a telco-funded youth screen-balance program, with its CEO noting physical activity gives teens \"a healthy alternative to excessive scrolling\" \u2014 proof YMCA is already courted for exactly this kind of screen-time initiative and open to funded partnerships, reinforcing it as a strong direct-GTM target alongside the UK chapter."
-  },
   "ymca of metropolitan chicago (w/ city of chicago)": {
     "category": "Faith-based & Youth Org (regional, teen-focused)",
     "confidence": "medium",
@@ -4528,20 +4393,5 @@
     "source_url": "https://civiciq.com/blog/26-states-now-require-school-cell-phone-bans-2026-k-12-policy-tracker-implementation-guide",
     "suggested_type": "GTM partner prospect",
     "why_fits": "Yondr already has an active school-district presence (e.g., district-wide implementation in Taunton MA, bell-to-bell rollout in Penfield NY) tied to the wave of 26 state-mandated cell phone bans, giving NOMO a ready-made bundling/co-sell channel into districts that have already bought phone-restriction infrastructure but lack a positive-reinforcement layer."
-  },
-  "youth on course": {
-    "category": "Youth Sports & Athletic Leagues",
-    "confidence": "medium",
-    "first_rejected": "2026-08-31",
-    "last_rejected": "2026-08-31",
-    "last_shown": null,
-    "name": "Youth on Course",
-    "reason": "Niche, golf-specific audience; not a strong scale fit for NOMO's broader teen base.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://mygolfspy.com/news-opinion/want-to-get-your-kids-into-golf-heres-a-collab-you-cant-pass-up/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "A nonprofit providing golf access to kids 18-and-under with chapters in the US, Canada and Australia, recently renewing a national venue partnership with Topgolf for member perks \u2014 shows an established, deal-friendly organization with a large youth roster and parent/coach buyer base, a genuine gap in the sports vertical."
   }
 }

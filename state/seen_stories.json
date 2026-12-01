@@ -1,11 +1,6 @@
 {
-  "last_success": "2026-11-26T22:18:51.895189+00:00",
+  "last_success": "2026-12-01T03:44:24.713391+00:00",
   "seen_stories": {
-    "00fd61c71a7f2e3b": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-12",
-      "headline": "Imprint Raises $130M at $1.9B Valuation to Power AI-Era Brand Loyalty and Co-Branded Rewards Cards"
-    },
     "02658c84e1fb69ba": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-19",
@@ -21,6 +16,11 @@
       "first_seen": "2026-11-24",
       "headline": "Rhode Island AG sues TikTok over alleged addictive design and deceptive child-safety claims"
     },
+    "0666bbeaa8342400": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-01",
+      "headline": "X Introduces Parental Controls for Teenage Users, Adds Screen-Time and Content Restrictions"
+    },
     "08e6b37caccf5577": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
@@ -31,6 +31,11 @@
       "first_seen": "2026-11-19",
       "headline": "Teens, in Open Letter, Criticize Adults Over Social Media Bans: 'Do the Real Work'"
     },
+    "134ad7fd3e15270b": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-01",
+      "headline": "UK Parliament Updates Briefing on Social Media Ban for Under-16s"
+    },
     "1406a219362624c5": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-19",
@@ -40,6 +45,16 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-24",
       "headline": "Ofcom publishes rapid assessment on age assurance to underpin UK's forthcoming under-16 social media ban"
+    },
+    "252653e5a4b4ebe6": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-01",
+      "headline": "California School District Sues Meta, Snap, TikTok and Google Under RICO Law Over Teen Addiction"
+    },
+    "261f1324dc8d4eca": {
+      "entity_or_topic": "OPAL",
+      "first_seen": "2026-12-01",
+      "headline": "Opal launches 'Location Rules' letting users restrict phone use by physical place (home, school)"
     },
     "2987e29c78a118f1": {
       "entity_or_topic": "Litigation against major platforms",
@@ -56,25 +71,10 @@
       "first_seen": "2026-11-24",
       "headline": "Almost $1bn raised in FinTech deals in strong week for investment"
     },
-    "340df7a0ecf77a90": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-12",
-      "headline": "Meta to Use AI to Identify Teens Posing as Adults on Instagram"
-    },
-    "3881a938fcbe3835": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-12",
-      "headline": "Meta's AI Age-Check Goes Global: Can It Protect Teens?"
-    },
     "421616fa42159fea": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-19",
       "headline": "Italy set to restrict social media access for teenagers by year-end"
-    },
-    "4436a75a8a9551dc": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-16",
-      "headline": "Australian class actions expand to YouTube, Snapchat and TikTok over harm to minors"
     },
     "52c8d3c60d563b13": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -101,15 +101,10 @@
       "first_seen": "2026-11-19",
       "headline": "Loyalty Newswire: new rewards-platform funding, consolidation and market-sizing moves"
     },
-    "8a42777f17ccc1db": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-16",
-      "headline": "Google, Meta and TikTok sue to block New York's social media mental-health warning law"
-    },
-    "9457d4e6a2f260e7": {
+    "87baaeb9f11c281f": {
       "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-16",
-      "headline": "Loyalty industry newswire: big-brand consolidation, fintech rewards expansion, and new seed funding (Squeez, Points4Purpose)"
+      "first_seen": "2026-12-01",
+      "headline": "Australia's eSafety Commissioner Keeps Five Investigations Open on Meta, TikTok, Snap, YouTube Over Under-16 Ban"
     },
     "95fa89c67a5fc790": {
       "entity_or_topic": "Youth social media policy and regulation",
@@ -120,6 +115,11 @@
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-11-24",
       "headline": "Bipartisan five-state coalition sues TikTok in state courts over harm to minors"
+    },
+    "9860be5099512e8e": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-01",
+      "headline": "Study: Meta's Teen Screen-Time Settlement Will Impact Only ~8% of Teens Without Industry-Wide Rules"
     },
     "9b8e178b7c5c7db3": {
       "entity_or_topic": "Youth social media policy and regulation",
@@ -136,70 +136,45 @@
       "first_seen": "2026-11-24",
       "headline": "Oregon and Virginia AGs sue SpaceX/X over Grok-generated child sexual abuse material"
     },
-    "b095632a91951523": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-12",
-      "headline": "Google, TikTok and Meta Sue California Over New Social Media Law"
-    },
     "b5a3835d5711369a": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "Under-16 social media ban: five tech giants still under investigation nearly a year on"
-    },
-    "bb652f55d4a97041": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-16",
-      "headline": "Washington AG drops youth social media legislation push after Meta settlement delivers safety features and funding"
-    },
-    "c012c5aedebffa55": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-12",
-      "headline": "UK Weighs Expanding Under-16 Social Media Ban to YouTube Kids, Spotify and Lego Play Over Recommenders"
     },
     "c6643e5136226bca": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-11-19",
       "headline": "Wisconsin AG Kaul sues TikTok over youth mental health harms"
     },
-    "c6f91ace704eb645": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-16",
-      "headline": "Internet trade group NetChoice sues New York over social media 'warning label' law"
-    },
     "c7eef478ff8ee6fa": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-26",
       "headline": "Nine Illinois Residents Sue Meta, TikTok, Snapchat and YouTube Over Teen Addiction Design"
+    },
+    "dac804a7c8ab6268": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-01",
+      "headline": "Thanksgiving Week Brings Wave of US Lawsuits Hitting Disney, Walmart, Gas Chains and Social Platforms; Privacy Regulators Coordinate"
     },
     "e1f47374d450ee99": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-26",
       "headline": "New Teen Social Media Addiction Lawsuit Filed as MDL Claims Pass 4,300"
     },
-    "e328dbd91e60bf45": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-16",
-      "headline": "UK Ofcom tightens online child-safety rules ahead of under-16 social media ban"
-    },
-    "e5f0b25d8f420712": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-12",
-      "headline": "Platforms' California Suit Follows String of State AG Settlements and Trials Over Kids' Data and Addiction"
-    },
     "ec4dfd84a7c3b8c6": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-19",
       "headline": "Italy Moves to Ban Social Media for Minors Under 13"
     },
+    "f704fb69a1684d77": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-01",
+      "headline": "Ofcom Opens UK Online Safety Act Investigation Into Telegram and Teen Chat Platforms"
+    },
     "f93fd5c55cc48224": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "NetChoice Sues Over NY Teen Social Media Restriction Law"
-    },
-    "fd02dcd19f4a0879": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-16",
-      "headline": "Meta and TikTok settlements show state AGs using litigation to force durable platform governance changes"
     },
     "ff90d63bac2195e0": {
       "entity_or_topic": "Youth social media policy and regulation",

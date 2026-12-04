@@ -1,0 +1,265 @@
+{
+  "competition": [
+    {
+      "headline": "Opal Screen Time App Hit with Class Action Over Alleged Secret Data Sharing to Amplitude",
+      "source": "Settlement Insight",
+      "summary": "A California federal class action alleges Opal (~4M users, Harvard/UCLA partnerships) secretly shared sensitive onboarding data \u2014 compulsive-use habits, age, job, triggers \u2014 with Amplitude despite privacy-policy claims of on-device-only storage. Raises legal/reputational risk for a direct screen-time competitor and sharpens scrutiny on data handling across the category, including NOMO's own youth/school-facing data practices.",
+      "url": "https://settlementinsight.com/opal-lawsuit"
+    }
+  ],
+  "gtm_prospects": [],
+  "industry": [
+    {
+      "headline": "Minnesota's 'Stop Harms for Addictive Social Media Act' Takes Effect, Targeting TikTok's Teen Accounts",
+      "source": "Lawyer Monthly",
+      "summary": "New Minnesota law forces structural changes (default chronological feeds, limits on personalization/behavioral tracking) for under-16 accounts on platforms over $1B ad revenue, currently covering TikTok. Adds to the US regulatory tailwind behind screen-time-reduction tools as NOMO's US GTM ramps up.",
+      "url": "https://lawyer-monthly.com/2026/12/minnesota-social-media-law-tiktok-teen-accounts/"
+    },
+    {
+      "headline": "UK Commons Library updates briefing on under-16 social media ban implementation",
+      "source": "House of Commons Library",
+      "summary": "Confirms Section 70 of the Children's Wellbeing and Schools Act 2026 codified the legal mechanism (new OSA section 214A) behind the UK's under-16 social media ban announced June 2026, giving NOMO's UK pilot and CEO's policy engagement a concrete legislative hook.",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10468/"
+    },
+    {
+      "headline": "UK government weighs stronger regulator powers over harmful content as officials say platforms aren't deterred",
+      "source": "Feedzop",
+      "summary": "UK Digital Minister Ian Murray is pushing for enhanced Ofcom enforcement powers against harmful content ahead of the Spring 2027 under-16 ban, citing rising adolescent eating-disorder diagnoses. Reinforces policy momentum directly relevant to CEO Leonardo's UK engagement.",
+      "url": "https://www.feedzop.com/en-us/news/health/uk-considers-stronger-social-media-rules-child-safety"
+    },
+    {
+      "headline": "Massachusetts lawmakers reach deal on school cellphone ban and under-14 social media restrictions",
+      "source": "WGBH",
+      "summary": "Conference committee reached a preliminary deal on a bell-to-bell school cellphone ban plus a ban on addictive social media accounts/features for under-14s, building on the August Meta settlement. Directly touches NOMO's core in-school behavior use case and signals growing state-level enforcement appetite.",
+      "url": "https://wgbh.org/news/local/2026-12-01/school-cellphone-social-media-regulations-move-closer-to-becoming-mass-law"
+    },
+    {
+      "headline": "New Mexico sues Elon Musk's X and xAI over Grok-generated child sexual abuse images, citing unfair collection of children's data",
+      "source": "Courthouse News Service",
+      "summary": "New Mexico's AG sued X/xAI/SpaceX alleging Grok generated CSAM of real children and asserting 'unfair collection and exploitation of children's data' as a standalone claim \u2014 the third state AG suit against the Musk ecosystem in roughly a week. Strengthens the narrative that platforms monetizing teen data/attention face mounting legal risk, supporting NOMO's safer-alternative pitch to schools and parents.",
+      "url": "https://www.courthousenews.com/new-mexico-sues-x-over-ai-nudification/"
+    },
+    {
+      "headline": "Could the UK's Under-16 Social Media Ban Backfire? Early Australia Data Raises Enforcement Doubts",
+      "source": "Join The Claim",
+      "summary": "Regulator data shows under-16 social media accounts fell from 52.4% to 42.1% but over 40% still have accounts, raising enforcement-gap questions ahead of the UK's spring 2027 ban. Useful talking point for NOMO's UK school/policy pitch that incentive-based tools complement blunt access bans.",
+      "url": "https://jointheclaim.com/could-the-uks-under-16-social-media-ban-backfire"
+    },
+    {
+      "headline": "New study challenges 'teen social media panic' narrative on self-esteem and socializing",
+      "source": "Phys.org",
+      "summary": "Michigan State researchers found social media use didn't reduce in-person time with friends or lower self-esteem over time for most teens. Counter-narrative research suggests NOMO's messaging should lean on focus/sleep/behavior benefits rather than broad mental-health-harm claims.",
+      "url": "https://phys.org/news/2026-12-major-teen-social-media-panic.html"
+    },
+    {
+      "headline": "JAMA study estimates reach of hypothetical two-hour daily social media limits on teens",
+      "source": "World Today News",
+      "summary": "A Meta-only two-hour limit would reach just 7.7% of teens versus 63% if TikTok, YouTube and Snapchat adopted it too \u2014 underscoring the limits of single-platform rules and the case for app-agnostic, behavior-based interventions like NOMO.",
+      "url": "https://www.world-today-news.com/hypothetical-two-hour-social-media-limit-could-reach-63-percent-of-teens-study-finds/"
+    }
+  ],
+  "new_candidates": [],
+  "partner_prospects": [],
+  "quiet_day": false,
+  "reconsider": [
+    {
+      "category": "Gamified screen-time reduction app",
+      "confidence": "high",
+      "name": "Island (YC-backed)",
+      "reason": "Duplicate entry of the already-included 'Island' candidate (same entity/story).",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
+      "suggested_type": "Competitor",
+      "why_fits": "Y Combinator-backed startup that just launched a screen-time app turning reduced phone use into a farming-sim game with reward unlocks, directly overlapping NOMO's gamified screen-time-reduction model and targeting the same discipline-for-reward mechanic."
+    },
+    {
+      "category": "Task-based screen-time unlock app",
+      "confidence": "medium",
+      "name": "FocusFlow",
+      "reason": "Single-student-built niche app with no meaningful scale or traction; too marginal to track as a competitive signal.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://www.thelantern.com/2026/11/ohio-state-student-builds-app-that-makes-users-earn-screen-time/",
+      "suggested_type": "Competitor",
+      "why_fits": "<cite index=\"1-5\">FocusFlow, a free iPhone app available on the App Store, locks distracting apps until users complete tasks and provide photo evidence of their work</cite>, and <cite index=\"1-11\">its creator had tried ScreenZen, BePresent and Apple's built-in screen time controls before switching to FocusFlow</cite>, placing it squarely in the reward-for-reduced-screen-time competitive set among students."
+    },
+    {
+      "category": "Gamified student wellness/rewards app",
+      "confidence": "medium",
+      "name": "Rallee (with Philadelphia Flyers/NHL)",
+      "reason": "Duplicate of the other Rallee/Philadelphia Flyers entry kept under new_candidates.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://www.phillytrib.com/news/the-learning-key/philly-school-district-expand-student-wellness-program-with-flyers-rallee-app/article_b8d15ab1-da94-4343-bbe4-f0287b74e5a0.html",
+      "suggested_type": "Competitor",
+      "why_fits": "<cite index=\"17-2,17-8\">The School District of Philadelphia has partnered with the Philadelphia Flyers and Rallee, an interactive app that blends physical activity with learning, with the app featuring 'Flyers World,' a themed experience with games, rewards'</cite> - a rewards/gamification app actively winning district-level school partnerships, directly competing for the same procurement channel NOMO targets."
+    },
+    {
+      "category": "Multi-venue teen experience pass (zoo, museums, attractions)",
+      "confidence": "medium",
+      "name": "Dallas Park & Recreation \u2013 Teen All Access Pass coalition",
+      "reason": "Duplicate of the stronger, higher-confidence Dallas Teen All-Access Pass (State Fair) entry already kept.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://www.meetdaisy.co/calendars/the-sixth-floor-museum/events/dallas-teen-all-access-pass",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "A single teen pass unlocks free admission across a roster of venues (zoo, museums, arboretum, skating rink, library, etc.) for ages 13-17 \u2014 exactly the 'city green pass / museum ticket' tradeable-inventory model NOMO already runs with Fever and GetYourGuide, but opens a multi-venue municipal bundle rather than a single brand."
+    },
+    {
+      "category": "Pro sports league/team tickets",
+      "confidence": "medium",
+      "name": "Milwaukee Brewers / Brewers Community Foundation",
+      "reason": "Narrow, single-market museum-voucher program; vague fit as a scalable tradeable ticket partnership, medium confidence.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://www.waow.com/community/visit-local-childrens-museums-get-free-brewers-tickets/article_f0d28a8a-d36f-482c-b190-ba2458a55e00.html",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Recently launched a youth ticket-voucher program (BCF Museum Days) giving free game tickets to teens, showing appetite for exactly the kind of tradeable, teen-friendly ticket inventory NOMO already sources from NFL/NBA/Premier League \u2014 MLB is a notable gap in the current lineup."
+    },
+    {
+      "category": "City-wide teen museum access pass",
+      "confidence": "medium",
+      "name": "NYC Culture Pass",
+      "reason": "Redundant with STAMP Pass/CityPASS in the same city-wide teen museum-pass category; lower confidence and overlapping inventory.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://helpnewyork.com/nyc-library-summer-reading-culture-pass-2026-parents-free/",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Culture Pass, run by Brooklyn Public Library, Queens Public Library, and NYPL, lets cardholders age 13 and older reserve free admission across more than 50 NYC museums, zoos, gardens, and cultural institutions. As a single integration point covering dozens of venues for teens, it mirrors the 'city green pass' style reward NOMO is seeking and isn't currently represented among NOMO's museum/experience partners."
+    },
+    {
+      "category": "State legislation / Municipalities & States vertical",
+      "confidence": "high",
+      "name": "Massachusetts phone-free schools / under-14 social media bill",
+      "reason": "Overlaps with the same legislative story already covered in the industry section; not a distinct actionable partner lead.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://wgbh.org/news/local/2026-12-01/school-cellphone-social-media-regulations-move-closer-to-becoming-mass-law",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Massachusetts conferees just reached a preliminary agreement to establish a bell-to-bell cellphone ban and restrict addictive social media features for under-14s statewide, creating an imminent policy mandate that districts and the state will need compliant, reward-based tools to implement \u2014 a direct opening for NOMO's Municipalities/States and Education verticals."
+    },
+    {
+      "category": "Municipalities",
+      "confidence": "medium",
+      "name": "City of Dallas Teen All-Access Pass (Dallas Parks & Recreation / Office of Arts & Culture)",
+      "reason": "Duplicate of the same Dallas program, better framed as a Rewards partner prospect (museum/attraction ticket inventory) and kept under that type instead.",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://www.cbsnews.com/texas/news/dallas-texas-teen-all-access-pass-6-29-2026/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Dallas relaunched its Teen All-Access Pass, a city-run program bundling free teen access to museums, the zoo, arboretum, and cultural venues for ages 13-17 \u2014 exactly the kind of municipal teen-engagement program NOMO's Municipalities vertical could partner with, and a potential template/reward-inventory source (museum, cultural attraction access) for the rewards-partner angle too."
+    },
+    {
+      "category": "Municipality / youth wellness funding",
+      "confidence": "medium",
+      "name": "City of Seattle Youth Mental Health Initiative",
+      "reason": "Generic municipal funding announcement, redundant with more concrete/actionable municipal examples already kept (Massachusetts, Pennsylvania, NY).",
+      "region": "US",
+      "reject_count": 1,
+      "shown_count": 0,
+      "source_url": "https://education.seattle.gov/city-of-seattle-expands-youth-mental-health-services-with-7-million-in-local-provider-partnerships/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Seattle increased 2025-2026 youth mental health and wellness investment to $19.25 million with city departments funding teen-focused digital and in-person wellness providers through school partnerships, illustrating exactly the kind of municipal decision-maker relationship Leo's Municipalities vertical targets."
+    }
+  ],
+  "rejected_today": [
+    {
+      "category": "Gamified screen-time reduction app",
+      "confidence": "high",
+      "name": "Island (YC-backed)",
+      "reason": "Duplicate entry of the already-included 'Island' candidate (same entity/story).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
+      "suggested_type": "Competitor",
+      "why_fits": "Y Combinator-backed startup that just launched a screen-time app turning reduced phone use into a farming-sim game with reward unlocks, directly overlapping NOMO's gamified screen-time-reduction model and targeting the same discipline-for-reward mechanic."
+    },
+    {
+      "category": "Multi-attraction city pass / museum tickets",
+      "confidence": "medium",
+      "name": "CityPASS (Boston, incl. Museum of Fine Arts)",
+      "reason": "Duplicate of the already-included 'CityPASS' candidate covering the same Boston MFA addition.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.citybuzz.co/2026/04/14/museum-of-fine-arts-boston-joins-citypass-program-expanding-cultural-access-for-visitors/",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "CityPASS recently expanded its Boston bundle to include the Museum of Fine Arts alongside attractions like the New England Aquarium and Museum of Science, offering discounted multi-attraction mobile tickets \u2014 fits the 'museum tickets/city green pass' reward criteria with a tradeable, scalable ticket inventory across multiple US metros."
+    },
+    {
+      "category": "State legislation / Municipalities & States vertical",
+      "confidence": "high",
+      "name": "Massachusetts phone-free schools / under-14 social media bill",
+      "reason": "Overlaps with the same legislative story already covered in the industry section; not a distinct actionable partner lead.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://wgbh.org/news/local/2026-12-01/school-cellphone-social-media-regulations-move-closer-to-becoming-mass-law",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Massachusetts conferees just reached a preliminary agreement to establish a bell-to-bell cellphone ban and restrict addictive social media features for under-14s statewide, creating an imminent policy mandate that districts and the state will need compliant, reward-based tools to implement \u2014 a direct opening for NOMO's Municipalities/States and Education verticals."
+    },
+    {
+      "category": "Telco-backed youth screen-time/rewards & gamification program",
+      "confidence": "medium",
+      "name": "Rogers Screen Break (Rogers Communications)",
+      "reason": "Canada falls under NOMO's exploratory-only region tier; doesn't signal expansion into BR/US/UK despite thematic model relevance.",
+      "region": "Other",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://about.rogers.com/news-ideas/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time/",
+      "suggested_type": "Competitor",
+      "why_fits": "A major telco launched a five-year national program rewarding and engaging youth around reduced screen time, partnering with pro athletes and naming YMCA as its first youth-org partner \u2014 validates (and competes for) exactly the Telco/MVNO distribution and Faith-based/Youth-Org GTM motions NOMO is pursuing, just in Canada rather than the US."
+    },
+    {
+      "category": "Fast food, redeemable loyalty/merch rewards",
+      "confidence": "medium",
+      "name": "Pizza Hut (Hut Rewards)",
+      "reason": "Redundant with the higher-confidence Chipotle candidate covering the same fast-casual Gen-Z loyalty relaunch trend.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://chainstoreage.com/news-briefs/2026-04-21?article=pizza-hut-relaunches-loyalty-program",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Pizza Hut relaunched Hut Rewards in 2026 explicitly to meet Gen Z expectations, adding exclusive merch drops (e.g., Space Jam) and member-first experiences alongside free, points-based redemptions \u2014 realistic, tradeable reward inventory for a teen audience similar to NOMO's current food/merch partners."
+    },
+    {
+      "category": "Nonprofit health plan / Medicaid payer, teen wellness distribution",
+      "confidence": "medium",
+      "name": "CareSource",
+      "reason": "Redundant with the Molina Healthcare candidate \u2014 same underlying BeMe Health insurer-distribution narrative.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.caresource.com/newsroom/press-releases/beme-teams-up-with-caresource-to-provide-digital-mental-health-support-for-teens/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "CareSource, a nonprofit health plan, has directly funded and distributed a teen-specific digital wellness app to tens of thousands of Medicaid-covered teens, demonstrating payer appetite for exactly the kind of teen digital-wellbeing program NOMO offers \u2014 a concrete insurance-vertical gap since NOMO currently has zero GTM partners."
+    },
+    {
+      "category": "NCAA Conference",
+      "confidence": "medium",
+      "name": "The American Conference (NCAA)",
+      "reason": "Vague why_fits \u2014 names no specific partner ('a digital health/engagement provider'), lacking concrete grounding.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.precedenceresearch.com/news/llh-healthcare-american-conference-partnership",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "The American Conference signed a new multi-year partnership (July 2026) with a digital health/engagement provider covering student-athlete wellness and digital fan engagement, signaling conferences are actively receptive to new wellness-tech deals right now \u2014 a timely opening for NOMO's NCAA conference outreach."
+    }
+  ],
+  "tracking_counts": {
+    "competitors": 5,
+    "gtm_prospects": 0,
+    "partner_prospects": 0
+  }
+}

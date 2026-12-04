@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-01T03:44:24.713391+00:00",
+  "last_success": "2026-12-04T08:29:56.500399+00:00",
   "seen_stories": {
-    "02658c84e1fb69ba": {
+    "0327231ae71a211b": {
       "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-19",
-      "headline": "Apple adds Social Media-specific 'Time Allowances' and age-rating questions for apps"
+      "first_seen": "2026-12-04",
+      "headline": "Could the UK's Under-16 Social Media Ban Backfire? Early Australia Data Raises Enforcement Doubts"
     },
     "0419d62e11a7e9f2": {
       "entity_or_topic": "Youth social media policy and regulation",
@@ -26,20 +26,15 @@
       "first_seen": "2026-11-26",
       "headline": "Abington schools are now discouraging screen use, but not banning it"
     },
-    "12a16ba12b5f3d73": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-19",
-      "headline": "Teens, in Open Letter, Criticize Adults Over Social Media Bans: 'Do the Real Work'"
-    },
     "134ad7fd3e15270b": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-01",
       "headline": "UK Parliament Updates Briefing on Social Media Ban for Under-16s"
     },
-    "1406a219362624c5": {
+    "16809a767139c725": {
       "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-19",
-      "headline": "Harvard study: strict phone bans add 1-2 weeks of learning a year"
+      "first_seen": "2026-12-04",
+      "headline": "New study challenges 'teen social media panic' narrative on self-esteem and socializing"
     },
     "204df960574d70e9": {
       "entity_or_topic": "Youth social media policy and regulation",
@@ -61,45 +56,25 @@
       "first_seen": "2026-11-26",
       "headline": "Rhode Island becomes latest state to sue TikTok over child safety and data harms"
     },
-    "2bae5fa4153bb5a9": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-19",
-      "headline": "New York's social media mental-health warning mandate challenged in new lawsuit"
-    },
     "2c5006e50e629ae9": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-11-24",
       "headline": "Almost $1bn raised in FinTech deals in strong week for investment"
-    },
-    "421616fa42159fea": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-19",
-      "headline": "Italy set to restrict social media access for teenagers by year-end"
-    },
-    "52c8d3c60d563b13": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-19",
-      "headline": "NetChoice sues New York over social media mental-health warning label law"
-    },
-    "53d436287782d813": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-19",
-      "headline": "Bipartisan push to ban teens from social media in New Zealand"
     },
     "587faa39fba6eb94": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "Screening, searching and confiscating powers in schools (UK phone-ban guidance)"
     },
+    "6171c724e0cfab54": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-04",
+      "headline": "Massachusetts lawmakers reach deal on school cellphone ban and under-14 social media restrictions"
+    },
     "7660bbb2a8661a29": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "Indiana Sued Over Social Media Age Verification Law"
-    },
-    "7a72249cc1b48488": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-19",
-      "headline": "Loyalty Newswire: new rewards-platform funding, consolidation and market-sizing moves"
     },
     "87baaeb9f11c281f": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -121,6 +96,11 @@
       "first_seen": "2026-12-01",
       "headline": "Study: Meta's Teen Screen-Time Settlement Will Impact Only ~8% of Teens Without Industry-Wide Rules"
     },
+    "9b2537eed393c546": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-04",
+      "headline": "UK Commons Library updates briefing on under-16 social media ban implementation"
+    },
     "9b8e178b7c5c7db3": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
@@ -136,15 +116,30 @@
       "first_seen": "2026-11-24",
       "headline": "Oregon and Virginia AGs sue SpaceX/X over Grok-generated child sexual abuse material"
     },
+    "b323ed273dfcae94": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-04",
+      "headline": "Minnesota's 'Stop Harms for Addictive Social Media Act' Takes Effect, Targeting TikTok's Teen Accounts"
+    },
+    "b51a9b598392d6c8": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-04",
+      "headline": "Three state AG lawsuits against Musk's Grok filed within nine days over child sexual abuse material and kids' data"
+    },
     "b5a3835d5711369a": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "Under-16 social media ban: five tech giants still under investigation nearly a year on"
     },
-    "c6643e5136226bca": {
+    "bc09373c532cb51f": {
       "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-19",
-      "headline": "Wisconsin AG Kaul sues TikTok over youth mental health harms"
+      "first_seen": "2026-12-04",
+      "headline": "New Mexico sues Elon Musk's X and xAI over Grok-generated child sexual abuse images, citing unfair collection of children's data"
+    },
+    "c3a34ae6cca32bbd": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-04",
+      "headline": "Onpoint Raises Fresh Friends-and-Family Round to Expand Rewards Ecosystem"
     },
     "c7eef478ff8ee6fa": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -161,25 +156,30 @@
       "first_seen": "2026-11-26",
       "headline": "New Teen Social Media Addiction Lawsuit Filed as MDL Claims Pass 4,300"
     },
-    "ec4dfd84a7c3b8c6": {
+    "e36dd05d751659a7": {
       "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-19",
-      "headline": "Italy Moves to Ban Social Media for Minors Under 13"
+      "first_seen": "2026-12-04",
+      "headline": "JAMA study estimates reach of hypothetical two-hour daily social media limits on teens"
+    },
+    "e858e58851784b9c": {
+      "entity_or_topic": "OPAL",
+      "first_seen": "2026-12-04",
+      "headline": "Opal Screen Time App Hit with Class Action Over Alleged Secret Data Sharing to Amplitude"
     },
     "f704fb69a1684d77": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-01",
       "headline": "Ofcom Opens UK Online Safety Act Investigation Into Telegram and Teen Chat Platforms"
     },
+    "f856379c1e05374c": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-04",
+      "headline": "UK government weighs stronger regulator powers over harmful content as officials say platforms aren't deterred"
+    },
     "f93fd5c55cc48224": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-11-26",
       "headline": "NetChoice Sues Over NY Teen Social Media Restriction Law"
-    },
-    "ff90d63bac2195e0": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-19",
-      "headline": "UK consultation moving toward under-16 social media ban by spring 2027"
     }
   }
 }

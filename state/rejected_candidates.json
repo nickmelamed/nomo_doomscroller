@@ -689,21 +689,6 @@
     "suggested_type": "Rewards partner prospect",
     "why_fits": "<cite index=\"29-3,29-4\">The City of Dallas Teen All-Access Pass gives youth ages 13 to 17 access to popular recreational and cultural attractions at no cost, made possible through partnerships with local cultural, recreational and entertainment groups</cite>, directly matching the 'city green pass' reward-type example (free zoo, museum, arboretum, skating rink access) NOMO already seeks, and is a fresh, recurring 2026 program."
   },
-  "city of dallas teen all-access pass (dallas park and recreation dept)": {
-    "category": "Municipality youth engagement program",
-    "confidence": "medium",
-    "first_rejected": "2026-09-10",
-    "last_rejected": "2026-09-10",
-    "last_shown": "2026-09-14",
-    "name": "City of Dallas Teen All-Access Pass (Dallas Park and Recreation Dept.)",
-    "reason": "Duplicate of the City of Dallas Parks & Recreation Teen All-Access Pass candidate covering the same program; kept the more detailed entry instead.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 1,
-    "source_url": "https://www.cbsnews.com/texas/news/dallas-texas-teen-all-access-pass-6-29-2026/",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "Dallas relaunched its Teen All-Access Pass, giving 25,000 youth ages 13-17 free access to recreational and cultural attractions through city-brokered partnerships with local organizations, mirroring the Municipalities GTM vertical NOMO is pursuing for direct city partnerships."
-  },
   "city of dallas teen all-access pass (dallas parks & recreation / office of arts & culture)": {
     "category": "Municipalities",
     "confidence": "medium",
@@ -1168,6 +1153,21 @@
     "source_url": "https://www.globenewswire.com/news-release/2026/01/29/3228666/0/en/Dayo-App-Replaces-Screen-Time-Bans-With-Financial-Incentives-for-Teens.html",
     "suggested_type": "Competitor",
     "why_fits": "A Portland-based digital wellness company launched 'Dayo Deals,' which rewards teens with cash for meeting screen time goals via a parent-funded wallet, directly competing with NOMO's reward-for-screen-time model for the teen demographic."
+  },
+  "dayo (dayo technologies inc)": {
+    "category": "Screen-time reward / fintech app for teens",
+    "confidence": "high",
+    "first_rejected": "2026-12-11",
+    "last_rejected": "2026-12-11",
+    "last_shown": null,
+    "name": "Dayo (Dayo Technologies Inc.)",
+    "reason": "Duplicate of kept Dayo candidate (same app/story).",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.globenewswire.com/news-release/2026/01/29/3228666/0/en/dayo-app-replaces-screen-time-bans-with-financial-incentives-for-teens.html",
+    "suggested_type": "Competitor",
+    "why_fits": "Dayo rewards teens with cash for meeting screen time goals and has launched Dayo Deals, which lets parents fund a digital wallet that unlocks cash rewards when teens stay under agreed screen time limits, with brand gift-card redemptions via Starbucks, Adidas, and Amazon \u2014 a direct gamified screen-time-reduction competitor to NOMO targeting the same teen audience."
   },
   "dayo deals": {
     "category": "Screen-time rewards marketplace app",
@@ -2654,6 +2654,36 @@
     "suggested_type": "Competitor",
     "why_fits": "Combines breathing-exercise awareness with bypass-proof iOS blocking, a newer entrant competing directly in the same screen-time-reduction category as Opal and One Sec."
   },
+  "peoria riverfront museum achievement passport": {
+    "category": "Museum rewards/passport program",
+    "confidence": "medium",
+    "first_rejected": "2026-12-11",
+    "last_rejected": "2026-12-11",
+    "last_shown": null,
+    "name": "Peoria Riverfront Museum Achievement Passport",
+    "reason": "Medium confidence, single small-market museum program, redundant with existing museum reward category (Fever).",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://peoriariverfrontmuseum.org/plan-your-visit/achievement-passport",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "This museum runs a free points-based Achievement Passport where visitors earn rewards and enter prize drawings (e.g., a family trip), demonstrating a tradeable, teen-accessible reward inventory model that fits NOMO's museum/city-pass style partner category and isn't yet in NOMO's partner list."
+  },
+  "phoenix art museum / the steele foundation": {
+    "category": "Museum access for teens",
+    "confidence": "medium",
+    "first_rejected": "2026-12-11",
+    "last_rejected": "2026-12-11",
+    "last_shown": null,
+    "name": "Phoenix Art Museum / The Steele Foundation",
+    "reason": "Medium confidence, redundant with existing museum-ticket reward partner (Fever), weak tradeable inventory (seasonal free-admission only).",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://azparenting.com/free-youth-admission-to-phoenix-art-museum-this-december/",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "Foundation-funded program giving all under-18s free museum admission during key school-break windows, showing an active, renewable model (repeating in summer 2027) for teen museum access that NOMO could plug into as a low-cost ticket reward alongside its existing Fever/GetYourGuide museum offers."
+  },
   "pizza hut (hut rewards)": {
     "category": "Fast food, redeemable loyalty/merch rewards",
     "confidence": "medium",
@@ -2745,19 +2775,19 @@
     "why_fits": "PlayFund gamifies reduced/earned screen time by having kids complete real-world activities to earn coins, track savings goals, and get weekly rewards \u2014 a close conceptual competitor to NOMO's challenge-and-reward model, aimed at a similar youth demographic."
   },
   "playmetrics": {
-    "category": "Youth sports registration & team-management software",
+    "category": "Youth Sports & Athletic Leagues (registration platform)",
     "confidence": "medium",
     "first_rejected": "2026-11-16",
-    "last_rejected": "2026-11-16",
+    "last_rejected": "2026-12-11",
     "last_shown": null,
     "name": "PlayMetrics",
-    "reason": "Fit is speculative ('could embed NOMO') rather than concrete; sports-registration software isn't a digital-wellness-specific channel.",
+    "reason": "Medium confidence, redundant with higher-confidence TeamSnap youth-sports GTM candidate already kept.",
     "region": "US",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
     "source_url": "https://backpr.com/switch/sports-connect",
     "suggested_type": "GTM partner prospect",
-    "why_fits": "As of late 2026, AYSO and Little League are both consolidating onto PlayMetrics as their official registration/software platform, making it a single integration point that could embed NOMO challenges or rewards messaging across two of the largest youth sports networks simultaneously \u2014 a genuine gap versus going league-by-league."
+    "why_fits": "Little League and AYSO are both migrating their national registration infrastructure to PlayMetrics as Sports Connect is sunset, making PlayMetrics the emerging system-of-record across the exact large-roster leagues (Little League, AYSO) named as priority GTM targets for the Youth Sports vertical."
   },
   "pop warner little scholars": {
     "category": "Youth Sports & Athletic Leagues",
@@ -2970,19 +3000,19 @@
     "why_fits": "Rogers just launched a five-year, $50M national program partnering with athletes to help youth balance screen time, validating the telco-as-distribution-partner thesis in NOMO's GTM plan (US Telcos & MVNOs vertical) and signaling carriers are actively funding teen screen-time initiatives."
   },
   "rogers communications \u2013 'screen break' program": {
-    "category": "Telco youth digital-wellness initiative",
+    "category": "Telco \u2014 youth digital-wellness distribution program",
     "confidence": "medium",
     "first_rejected": "2026-10-29",
-    "last_rejected": "2026-10-29",
+    "last_rejected": "2026-12-11",
     "last_shown": null,
     "name": "Rogers Communications \u2013 'Screen Break' program",
-    "reason": "Weak region fit \u2014 Canada/'Other' is not an active or near-term NOMO market; offered only as a speculative telco analog, not a concrete opportunity.",
+    "reason": "Medium confidence, exploratory-only region (Canada/Other), redundant with higher-priority Verizon/Rebel Telecom telecom-wellness GTM candidates already kept.",
     "region": "Other",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
     "source_url": "https://about.rogers.com/news-ideas/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time/",
     "suggested_type": "GTM partner prospect",
-    "why_fits": "Rogers launched a five-year, $50M national program partnering with pro athletes and the YMCA to help Canadian teens balance screen time, signaling that major telcos are actively investing in youth screen-time initiatives and validating NOMO's telco/MVNO distribution thesis (Leo's vertical) \u2014 a strong analog or potential cross-border scouting lead as US telcos consider similar plays."
+    "why_fits": "Rogers launched a five-year, $50 million national program in January 2026 dedicated to helping youth balance screen time, including an in-school program featuring pro athletes and grants to youth organizations (YMCA as first national partner) \u2014 demonstrating a major telco actively building the exact kind of in-school/youth-org screen-time distribution infrastructure that fits NOMO's Telco & MVNO GTM vertical (Leo) as a potential embedded-offering or co-marketing partner."
   },
   "rogers screen break": {
     "category": "Telco-backed youth screen-time program",
@@ -3270,19 +3300,19 @@
     "why_fits": "An EU-funded EdTech startup building an app that turns kids' screen time into a reward for completing real-world tasks, directly competing on the 'reward reduced screen time' mechanic and on EdTech-sector grant funding."
   },
   "scrollstash": {
-    "category": "Screen-time cash-reward app",
+    "category": "Screen-time reward app",
     "confidence": "medium",
     "first_rejected": "2026-11-19",
-    "last_rejected": "2026-11-19",
+    "last_rejected": "2026-12-11",
     "last_shown": null,
     "name": "ScrollStash",
-    "reason": "Thin evidence (app-store listing only); redundant with the stronger UK competitor candidate Fluid Focus.",
-    "region": "UK",
-    "reject_count": 1,
+    "reason": "Medium confidence with app-store-only sourcing and no press pickup; redundant with already-kept screen-time-reward competitors.",
+    "region": "US",
+    "reject_count": 2,
     "shown_count": 0,
-    "source_url": "https://play.google.com/store/apps/details?id=com.scrollstash.app&hl=en_US",
+    "source_url": "https://apps.apple.com/dk/app/scrollstash-screen-time-cash/id6759926485",
     "suggested_type": "Competitor",
-    "why_fits": "A teen-targeted app that pays users for reduced social media use, same value prop as NOMO's Moments system. <cite index=\"12-1,12-2\">It offers real cash for less scrolling, where a parent or guardian sets a weekly amount and every hour a teen stays off TikTok, Instagram, YouTube and 20+ other apps, they keep more of the money.</cite>"
+    "why_fits": "ScrollStash is a widget-based app where teens 13+ earn cash rewards for reducing time on apps like TikTok, Instagram, YouTube and Snap, using streak bonuses and guaranteed rewards \u2014 directly overlapping with NOMO's core gamified screen-time-reduction mechanic for the same teen demographic."
   },
   "scrolltoll": {
     "category": "Gamified app-block/effort-to-unlock app",
@@ -3298,6 +3328,21 @@
     "source_url": "https://getscrolltoll.app/blogs/how-to-reduce-screen-time",
     "suggested_type": "Competitor",
     "why_fits": "A newer blocker that requires camera-verified exercise (push-ups, squats, walking) to unlock blocked apps, positioning itself against Opal, Forest and ScreenZen as a 'pay a toll to scroll' alternative that gamifies effort rather than simple willpower, overlapping with NOMO's challenge-based mechanic."
+  },
+  "sentara health plans": {
+    "category": "Insurance / payer digital-wellness distribution",
+    "confidence": "medium",
+    "first_rejected": "2026-12-11",
+    "last_rejected": "2026-12-11",
+    "last_shown": null,
+    "name": "Sentara Health Plans",
+    "reason": "Stale 2024 press release; weak/indirect fit (partners with a different mental-health app, not a direct distribution analog for NOMO).",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://www.businesswire.com/news/home/20240509178806/en/BeMe-Health-Launches-Teen-Mental-Health-Partnership-with-Sentara-Health-Plans",
+    "suggested_type": "GTM partner prospect",
+    "why_fits": "Sentara Health Plans partnered with a teen digital health app to give over 20,000 teenage Medicaid members access to the platform, demonstrating the insurer-as-distribution-channel model for teen digital wellbeing products that fits NOMO's Insurance GTM vertical for embedding into employer-benefit and health-plan wellness programs."
   },
   "sheffield city council": {
     "category": "Municipality (UK)",
@@ -3330,19 +3375,19 @@
     "why_fits": "Sky Zone is cited alongside AMC Stubs as a go-to teen experience reward for milestone celebrations, filling a physical/active-entertainment gap NOMO's reward catalog currently lacks versus its ticket- and wellness-heavy lineup."
   },
   "smartsocial": {
-    "category": "District-sponsored digital wellness/EdTech partnership",
+    "category": "School digital-wellness/social-media safety platform",
     "confidence": "medium",
     "first_rejected": "2026-11-02",
-    "last_rejected": "2026-11-02",
+    "last_rejected": "2026-12-11",
     "last_shown": null,
     "name": "SmartSocial",
-    "reason": "A digital-safety/education resource, not a screen-time-reduction or app-block product; doesn't match the competitor fit bar (Opal/Brick/Forest/etc. category).",
+    "reason": "Category mismatch \u2014 a school curriculum/safety provider, not a screen-time/focus app matching the Opal/Brick/app-block competitor bar.",
     "region": "US",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
-    "source_url": "https://srpressgazette.com/school-district-partnership-to-support-student-safety-digital-wellness/",
+    "source_url": "https://brandzaffair.com/publisher_article/school-district-partnership-to-support-student-safety-digital-wellness/",
     "suggested_type": "Competitor",
-    "why_fits": "<cite index=\"26-2,26-3\">Santa Rosa County District Schools is continuing its partnership with SmartSocial for the 2026-27 school year, providing families free access to resources designed to help students stay safe, informed and successful online</cite>, showing SmartSocial actively winning the kind of district-level digital-wellness partnerships NOMO targets in its 6-12 Education GTM vertical."
+    "why_fits": "A digital wellness and social-media safety curriculum provider actively renewing district-level contracts (e.g., Santa Rosa County District Schools for 2026-27), competing directly in the same school/EdTech procurement channel NOMO is targeting for its 6-12 Education GTM vertical."
   },
   "sonic rewards": {
     "category": "QSR loyalty program with free-item redemptions",
@@ -3358,6 +3403,21 @@
     "source_url": "https://thewisemarketer.com/the-loyalty-newswire-april-20-2026/",
     "suggested_type": "Rewards partner prospect",
     "why_fits": "SONIC's new nationwide rewards program offers free, challenge-based food redemptions comparable to NOMO's McDonald's ice-cream partnership, and is built around a mobile app that gamifies earning. <cite index=\"33-5,33-6\">SONIC is turning cravings into freebies with the launch of SONIC Rewards, a brand-new loyalty program... letting guests earn free rewards and bonuses, unlock extras with challenges and get personalized deals every time they open the app.</cite>"
+  },
+  "stamp (greater philadelphia cultural alliance teen pass)": {
+    "category": "Museum/city cultural pass with points-based loyalty rewards",
+    "confidence": "medium",
+    "first_rejected": "2026-12-11",
+    "last_rejected": "2026-12-11",
+    "last_shown": null,
+    "name": "STAMP (Greater Philadelphia Cultural Alliance Teen Pass)",
+    "reason": "Medium confidence, redundant with kept TeenTix candidate and existing museum/ticket reward categories; thin differentiation.",
+    "region": "US",
+    "reject_count": 1,
+    "shown_count": 0,
+    "source_url": "https://philaculture.org/about-us/press-room/news/stamp-signs-up-over-11000-philly-teens-in-year-1-plans-to-launch-second-year-with-dance-party-additional-museums-and-loyalty-rewards/",
+    "suggested_type": "Rewards partner prospect",
+    "why_fits": "STAMP signed up over 11,000 Philadelphia teens and is rolling out a loyalty program where museum visits earn points redeemable for prizes like t-shirts and gift cards, fitting the museum-ticket/city-pass style tradeable reward inventory NOMO already sources (e.g., Fever, GetYourGuide) but for a new city market."
   },
   "stamp pass (greater philadelphia cultural alliance)": {
     "category": "Museum/cultural attraction teen pass",
@@ -3630,19 +3690,19 @@
     "why_fits": "Cigna's Foundation runs a multi-year, multi-million dollar Youth Mental Health grant program funding community organizations serving ages 5-18, signaling a large insurer actively seeking youth digital-wellness partners to fund \u2014 directly matching the insurance GTM vertical gap."
   },
   "the commons": {
-    "category": "School phone/app-restriction EdTech",
+    "category": "School phone-restriction app / Education GTM",
     "confidence": "high",
     "first_rejected": "2026-08-04",
-    "last_rejected": "2026-11-24",
+    "last_rejected": "2026-12-11",
     "last_shown": "2026-08-05",
     "name": "The Commons",
-    "reason": "Duplicate of 'The Commons App' candidate \u2014 same entity and source.",
+    "reason": "Duplicate of kept The Commons App candidate (same company/story).",
     "region": "US",
-    "reject_count": 3,
+    "reject_count": 4,
     "shown_count": 1,
     "source_url": "https://www.wscuhsd.org/o/analy/article/3026572/",
     "suggested_type": "Competitor",
-    "why_fits": "WSCUHSD is partnering with The Commons, a privacy-first app that helps students stay focused by limiting distracting apps during the school day, directly competing for school district screen-time contracts tied to California's Phone-Free Schools Act."
+    "why_fits": "Privacy-first app being adopted by school districts (e.g., WSCUHSD, BSD7) as the required third-party tool for complying with phone-free policies like California's AB3216 \u2014 a direct rival for the same 6-12 Education procurement conversations NOMO is targeting."
   },
   "the commons (phone-free campus platform)": {
     "category": "School phone-free program / EdTech screen-time vendor",
@@ -4095,19 +4155,19 @@
     "why_fits": "<cite index=\"24-1,24-2\">Verizon Innovative Learning, in partnership with Digital Promise, works side-by-side with schools and districts to provide students with internet-connected devices and enhance how teachers use technology, with 33 new schools joining for 2026-27, bringing the program's impact to 693 schools nationwide.</cite> Exactly matches NOMO's 'US Telcos & MVNOs' distribution vertical with an active, scaling school-district program to plug into."
   },
   "vivaly": {
-    "category": "Teen real-world-activity rewards/leaderboard app",
+    "category": "Teen social/real-world rewards app",
     "confidence": "medium",
     "first_rejected": "2026-11-16",
-    "last_rejected": "2026-11-16",
+    "last_rejected": "2026-12-11",
     "last_shown": null,
     "name": "Vivaly",
-    "reason": "Redundant with higher-confidence screen-time-reward competitors already surfaced (Island, Dayo); medium confidence with no distinctive differentiator.",
+    "reason": "Medium confidence with thin single-source coverage; redundant with stronger-sourced screen-time-reward competitors (Dayo, Island, Zenera) already kept.",
     "region": "US",
-    "reject_count": 1,
+    "reject_count": 2,
     "shown_count": 0,
     "source_url": "https://www.hypepotamus.com/georgia-high-school-students-vivaly-teen-screen-time-app/",
     "suggested_type": "Competitor",
-    "why_fits": "A newly launched (mid-2026) teen-built app that rewards users with points for completing real-world, off-phone challenges with friends, tracked via a leaderboard \u2014 mirrors NOMO's challenge/leaderboard/social-accountability mechanics aimed at the same teen audience."
+    "why_fits": "Teen-built app that rewards users with 'aura points' on a leaderboard for completing real-world, off-phone challenges with peers and partner brands \u2014 functionally mirrors NOMO's challenge/leaderboard/rewards model and targets the same 13+ audience."
   },
   "vodafone (\"18 before 18\" digital wellbeing campaign)": {
     "category": "Telco / youth digital wellbeing distribution",
@@ -4288,21 +4348,6 @@
     "source_url": "https://www.mlb.com/news/rogers-screen-break-school-program-begins",
     "suggested_type": "GTM partner prospect",
     "why_fits": "A telco-backed national screen-time reduction program just launched with YMCA as its first national partner, working with athlete ambassadors and schools on healthy screen-use programming for teens. This signals the Y network is actively open to structured, branded screen-time/digital-wellness partnerships right now, a genuine gap versus NOMO's current (nonexistent) GTM partner roster in the Faith-based & Youth Orgs vertical."
-  },
-  "ymca (us chapters)": {
-    "category": "Faith-based & Youth Orgs",
-    "confidence": "medium",
-    "first_rejected": "2026-09-10",
-    "last_rejected": "2026-09-10",
-    "last_shown": null,
-    "name": "YMCA (US chapters)",
-    "reason": "Generic partnership-rate survey statistic rather than a concrete, timely news hook; redundant with stronger youth-org candidates (Boys & Girls Clubs, Teen Tech Council) already surfaced.",
-    "region": "US",
-    "reject_count": 1,
-    "shown_count": 0,
-    "source_url": "https://recmanagement.com/articles/155884/ymca-ywca-jcc-and-boys-girls-club-trends",
-    "suggested_type": "GTM partner prospect",
-    "why_fits": "<cite index=\"22-1,22-12\">YMCAs report the highest partnership rates of any youth org type, with 100% of Y respondents forming partnerships and 89.1% partnering with local schools</cite>, and Y chapters have already anchored national screen-time programs (e.g., as the first national partner in a telco's youth screen-balance initiative) \u2014 a genuine gap since NOMO has zero GTM partners locked in today."
   },
   "ymca (you / cleveland ymca teen partnership model)": {
     "category": "Faith-based & Youth Orgs",

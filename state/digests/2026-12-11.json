@@ -1,0 +1,397 @@
+{
+  "competition": [
+    {
+      "headline": "Opal Android Release Notes - Dec 10 (v4.23.0): Live Score/Screen Time Counters, Full App Usage Tracking",
+      "source": "Opal Community (opalapp.com)",
+      "summary": "Opal shipped Android v4.23.0 with live count-up Score/Screen Time counters, a 'press back to close block screen' control, and granular app-usage tracking that logs every app opened \u2014 tightening its core gamified-scoring loop that directly competes with NOMO's Moments/leaderboard mechanics.",
+      "url": "https://community.opalapp.com/t/android-release-notes-thursday-december-10/11527"
+    },
+    {
+      "headline": "Opal iOS Release Notes - Dec 8 (v4.27): Redesigned Rules Tab, New Brain Games, LatAm Spanish Localization",
+      "source": "Opal Community (opalapp.com)",
+      "summary": "Opal shipped iOS v4.27 with a redesigned Rules tab for faster rule-setting, new 'brain games' in its Waiting Room, and a Latin America Spanish localization \u2014 continued rapid iteration on engagement/gamification features that overlap with NOMO's challenge-based model.",
+      "url": "https://community.opalapp.com/t/ios-release-notes-tuesday-december-8/11521"
+    },
+    {
+      "headline": "Brick's $59 NFC phone-blocker framed as 'a thoughtful present for a teenager'",
+      "source": "Feeldesain",
+      "summary": "Continued press frames Brick's no-subscription NFC phone-blocker as a one-time-purchase gift for teens \u2014 a low-cost hardware alternative to NOMO's rewards-app model that could appeal to parents seeking a simpler fix.",
+      "url": "https://feeldesain.com/brick-turns-willpower-into-a-gesture-walk-over-tap-and-your-phone-gets-boring.html"
+    },
+    {
+      "headline": "How Brick Turned Unpaid Celebrity Shout-Outs Into a Real Growth Engine",
+      "source": "Inc.com",
+      "summary": "Inc. profiles Brick's bootstrapped growth (hundreds of thousands of users, ~1.6M downloads) driven by organic celebrity mentions (Conan O'Brien, Bowen Yang, Lorde) \u2014 a lean, high-growth rival competing for the same screen-time-conscious teen/gift-giving audience without partnership deals.",
+      "url": "https://inc.com/brian-contreras/how-a-tech-detox-tool-turned-unpaid-shout-outs-from-conan-obrien-and-bowen-yang-into-a-real-growth-engine/91430574"
+    }
+  ],
+  "gtm_prospects": [],
+  "industry": [
+    {
+      "headline": "Massachusetts advances 'bell-to-bell' school phone ban plus under-14 social media restriction",
+      "source": "WGBH",
+      "summary": "Massachusetts lawmakers advanced a bell-to-bell school cellphone ban paired with a self-attestation-based under-14 social media restriction \u2014 a combination that mirrors NOMO's core value proposition in a US GTM-priority state.",
+      "url": "https://www.wgbh.org/news/local/2026-12-10/school-cell-phone-ban-social-media-restrictions-for-minors-approved-by-mass-lawmakers"
+    },
+    {
+      "headline": "Australia ban cuts accounts but not usage as UK expands crackdown scope",
+      "source": "Archyde",
+      "summary": "New survey data shows most Australian teens (86-91%, per overlapping reports) report little change in actual social media use despite the under-16 ban, with Meta reporting over 1.5M underage accounts removed, while the UK expands its own ban's scope to roughly 200 platforms \u2014 evidence that bans alone don't curb usage, strengthening the case for incentive-based tools like NOMO across the UK/AU policy conversations CEO Leonardo is engaged in.",
+      "url": "https://www.archyde.com/australias-under-16-social-media-ban-cut-accounts-but-not-usage-uk-now-expands-crackdown-to-200-platforms/"
+    },
+    {
+      "headline": "Meta asks Florida Supreme Court to block youth-harm consumer protection suit",
+      "source": "ByteWire News",
+      "summary": "Meta petitioned Florida's Supreme Court to block a state suit over addictive design harming minors, after Florida opted out of the $17.1B multistate settlement to pursue injunctive relief including age verification \u2014 mounting legal pressure on engagement-maximizing feeds reinforces interest in reward-based alternatives like NOMO.",
+      "url": "https://bytewire.news/meta-asks-florida-supreme-court-to-review-appellate-decision-allowing-youth-harm-lawsuit-to-proceed/"
+    },
+    {
+      "headline": "UK confirms under-16 social media ban, regulations laid before Parliament",
+      "source": "PBS NewsHour (AP)",
+      "summary": "The UK formally laid regulations banning under-16 social media accounts (effective May 26, 2027) with fines up to 10% of global revenue, plus planned curfews for 16-17s and default-off autoplay/personalized feeds \u2014 a direct regulatory tailwind for NOMO's UK pilot market where CEO Leonardo is already engaging policymakers.",
+      "url": "https://www.pbs.org/newshour/world/uk-announces-ban-on-social-media-for-children-under-16"
+    },
+    {
+      "headline": "Big tech trade group sues Vermont over kids' privacy 'Kids Code' law",
+      "source": "Manchester Journal / AP",
+      "summary": "NetChoice (Meta, TikTok, Google) sued Vermont over its 'Kids Code' law requiring strictest privacy defaults and barring addictive personalization for minors \u2014 part of a state-law wave (Vermont, California, New York) targeting the exact addictive engagement mechanics NOMO positions itself against.",
+      "url": "https://www.manchesterjournal.com/statenews/big-tech-sues-vermont-over-law-designed-to-protect-kids-privacy-on-social-media/5694102"
+    },
+    {
+      "headline": "New Meta class action alleges Facebook evaded under-13 age detection to harvest children's data",
+      "source": "ClaimDepot (case tracker)",
+      "summary": "A new federal class action alleges Meta deliberately evaded under-13 age-detection to keep harvesting children's data \u2014 fresh COPPA-style claims that reinforce parent/school anxiety over platform data practices, a backdrop favoring NOMO's data-light, reward-based model.",
+      "url": "https://www.claimdepot.com/cases/meta-class-action-alleges-facebook-collected-childrens-data-without-parental-consent"
+    },
+    {
+      "headline": "Iowa school districts join nationwide lawsuit against Meta, TikTok, Snapchat and YouTube",
+      "source": "KCRG/KCCI",
+      "summary": "Des Moines and Marshalltown school districts joined a nationwide, 4,700+ case MDL alleging social platforms were designed to addict minors \u2014 continued school-district litigation signals institutional appetite for NOMO-style alternatives in the US EdTech pipeline.",
+      "url": "https://www.kcrg.com/2026/12/09/central-iowa-school-districts-join-nationwide-lawsuit-against-meta-tiktok-snapchat-youtube/"
+    }
+  ],
+  "new_candidates": [
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Dayo",
+      "region": "US",
+      "source_url": "https://www.fastcompany.com/91507495/dayo-app-teen-phone-screen-time-reduction-parents-reward-starbucks-adidas",
+      "suggested_type": "Competitor",
+      "why_fits": "Dayo pays teens real cash/gift-card rewards (Starbucks, Adidas, Amazon) for hitting screen-time goals \u2014 the same 'reward real-world behavior change' mechanic NOMO uses \u2014 making it a direct US competitor alongside Opal and Brick already tracked."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Island (Screen Time Control)",
+      "region": "US",
+      "source_url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
+      "suggested_type": "Competitor",
+      "why_fits": "YC-backed app that gamifies screen-time discipline into a farming sim with unlockable rewards and a 'credit score' \u2014 directly parallels NOMO's Moments/leaderboard mechanic and is gaining fast press traction, warranting tracking alongside Opal and Brick."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "The Commons App",
+      "region": "US",
+      "source_url": "https://www.montanarightnow.com/bozeman/bozeman-school-district-requires-app-to-limit-phone-use-in-high-schools/article_dc465f41-b609-4cb8-a841-dad0a1362338.html",
+      "suggested_type": "Competitor",
+      "why_fits": "A school-mandated geofencing/app-blocking tool now required by multiple districts (Bozeman, West Sonoma, CA AB3216-compliant districts) \u2014 competes directly for the same 6-12 Education GTM conversations NOMO targets, fitting the 'app block' competitor category alongside Opal/Brick."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "CityPASS",
+      "region": "US",
+      "source_url": "https://www.newmediawire.com/news/explore-the-museum-of-fine-arts-boston-with-the-boston-citypass-ticket-7086332",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "CityPASS bundles discounted multi-attraction tickets (museums, zoos, landmarks) across major US cities and explicitly treats teens up to 17 as 'child' ticket holders, plus just added Boston's MFA \u2014 concrete, tradeable travel/attraction inventory that extends NOMO's existing GetYourGuide/Fever ticket categories into a multi-city pass format."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "NuCel (Nubank teen mobile plan)",
+      "region": "BR",
+      "source_url": "https://www.yozzo.com/mvno-news/nubank-mvno-nucel-teen-mobile-plan/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Nubank's new MVNO teen mobile plan in Brazil is a natural telecom distribution partner in NOMO's first contracted market (S\u00e3o Paulo/Rio), fitting the schools/telecom GTM model NOMO is building toward."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Rallee (with Philadelphia Flyers / NHL)",
+      "region": "US",
+      "source_url": "https://www.phillytrib.com/news/the-learning-key/philly-school-district-expand-student-wellness-program-with-flyers-rallee-app/article_b8d15ab1-da94-4343-bbe4-f0287b74e5a0.html",
+      "suggested_type": "Competitor",
+      "why_fits": "Rallee pairs a school-district wellbeing app (School District of Philadelphia) with branded prize unlocks (a Flyers 'World' experience) \u2014 the closest structural match yet to NOMO's own school-partnership-plus-brand-reward model, worth tracking as a template competitor."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Six Flags (Perks & Play program)",
+      "region": "US",
+      "source_url": "https://www.themeparks-us.com/news/changes-at-six-flags-in-2026-how-passholders-can-visit-film-and-earn-rewards",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Six Flags' new Perks & Play loyalty program (bring-a-friend tickets, discounts, in-park currency) fills a clear gap in NOMO's reward lineup \u2014 theme-park experiences, which NOMO doesn't yet offer despite covering concerts, museums, sports and cinema."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Merlin Entertainments",
+      "region": "UK",
+      "source_url": "https://retailtechinnovationhub.com/home/2026/5/13/sainsburys-nectar-loyalty-programme-connects-with-theme-parks-and-attractions-giant-merlin-entertainments",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Merlin's new Nectar-loyalty tie-up unlocks LEGOLAND, Alton Towers, Thorpe Park and the London Eye \u2014 strong teen/family attraction inventory that fills NOMO's theme-park gap and lands squarely in the UK, NOMO's actively growing pilot market."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Rebel Telecom",
+      "region": "UK",
+      "source_url": "https://www.telemediamagazine.com/new-mobile-model-combines-child-first-technology-with-a-give-back-network-that-reinvests-in-schools-and-communities/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "A UK child-first MVNO engaging Parliament on digital wellbeing safeguarding is a near-perfect telecom distribution match for NOMO's UK pilot, directly intersecting with CEO Leonardo's ongoing UK policy engagement."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Planet Fitness (NYC High School Summer Pass)",
+      "region": "US",
+      "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-03582",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Planet Fitness's NYC teen summer pass gives free gym access to 14-19 year-olds via a city/DOE partnership \u2014 a realistic, teen-fit reward category (free fitness access) NOMO's lineup lacks today (it has Down Dog and Future, but no basic gym-access reward)."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Gabb Wireless",
+      "region": "US",
+      "source_url": "https://businessmodelcanvastemplate.com/products/gabb-wireless-marketing-mix",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Gabb's ~600 US school-district partnerships supporting 'away-for-the-day' phone policies give it exactly the embedded schools-plus-telecom distribution NOMO needs, in a US-NOW priority market."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Boys & Girls Clubs of America",
+      "region": "US",
+      "source_url": "https://www.bgca.org/news-stories/2026/November/5-trends-affecting-kids-teens-in-the-2026-27-school-year/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "BGCA's SMART Girls program already shows measurable screen-time impact (61% of participants cut social use to under 2 hrs/day) and offers trusted community reach \u2014 exactly the kind of youth-org distribution NOMO's currently empty GTM lineup needs first."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "TeenTix",
+      "region": "US",
+      "source_url": "https://www.greaterseattleonthecheap.com/discount-museum-pass/",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "TeenTix's $5 nonprofit pass unlocks discounted/free movies, music, theatre, dance and visual art for 13-19 year-olds across many venues \u2014 a broader, cheaper multi-category alternative to NOMO's current Ticketmaster/Fever/Ingresso ticket partners."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Zenera (EarnIt App LTD)",
+      "region": "Other",
+      "source_url": "https://apps.apple.com/ca/app/zenera/id6749206291",
+      "suggested_type": "Competitor",
+      "why_fits": "Zenera directly mirrors NOMO's challenge/leaderboard/streak-reward mechanic turning screen time into real-world prizes \u2014 a close functional competitor worth tracking even as an exploratory-region signal."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "TeamSnap (MOJO app)",
+      "region": "US",
+      "source_url": "https://youthsportsbusinessreport.com/teamsnap-and-ayso-launch-free-coaching-curriculum-for-600-regional-programs/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "TeamSnap's MOJO coaching app now spans 600+ AYSO regional youth programs reaching millions of young athletes and their parents \u2014 a large-roster distribution channel NOMO's GTM lineup currently lacks entirely."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Verizon Digital Wellness Initiative (with #HalfTheStory)",
+      "region": "US",
+      "source_url": "https://www.verizon.com/about/news/students-organize-screen-free-connection-hunt",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Verizon is already funding teen-led, school-based digital wellness programs via #HalfTheStory's Teen Tech Council across New York schools \u2014 exactly the embedded telecom-plus-school distribution motion missing from NOMO's current (empty) GTM partner roster."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "iuh! (Claro-authorized school MVNO, Brazil)",
+      "region": "BR",
+      "source_url": "https://mvno-index.com/mvno-launches/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "iuh! is a Claro-authorized MVNO already embedded in ~4,000 Brazilian public schools \u2014 a concrete telecom-plus-education distribution channel in NOMO's first and most important contracted market (S\u00e3o Paulo/Rio)."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Vitality (Discovery Vitality / Vitality Group)",
+      "region": "UK",
+      "source_url": "https://www.discovery.co.za/vitality/family-health-teens",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Vitality already runs 'Vitality Active Rewards for Teens' \u2014 a 14-17 points-for-healthy-behavior program with retail/movie partners \u2014 and is expanding its platform to the US via Google, making it a near-perfect structural fit for an Insurance GTM vertical NOMO hasn't yet filled, in a key UK pilot market."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "Massachusetts Healey-Driscoll Administration (DESE / AG's Office)",
+      "region": "US",
+      "source_url": "https://www.boston.com/news/education/2026/09/28/another-district-bans-cellphones-as-healey-announces-1-million-in-phone-free-school-grants/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "MA's $1M Cell Phone-Free Schools grant program is a state government actively funding the exact problem NOMO solves \u2014 a clear, fundable entry point for NOMO's currently empty GTM partner roster in a US-NOW priority market."
+    },
+    {
+      "category": null,
+      "confidence": null,
+      "name": "New Jersey Department of Education (NJDOE)",
+      "region": "US",
+      "source_url": "https://www.thebostonexaminer.com/agp-article/917604048-states-are-funding-phone-free-school-grants-for-2026-27",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "NJ's statewide phone-free-schools law (effective 2026-27) comes with a state grant for bell-to-bell device storage \u2014 a budgeted, mandated state agency opportunity directly aligned with NOMO's school-screen-time mission."
+    }
+  ],
+  "partner_prospects": [],
+  "quiet_day": false,
+  "reconsider": [],
+  "rejected_today": [
+    {
+      "category": "Teen social/real-world rewards app",
+      "confidence": "medium",
+      "name": "Vivaly",
+      "reason": "Medium confidence with thin single-source coverage; redundant with stronger-sourced screen-time-reward competitors (Dayo, Island, Zenera) already kept.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.hypepotamus.com/georgia-high-school-students-vivaly-teen-screen-time-app/",
+      "suggested_type": "Competitor",
+      "why_fits": "Teen-built app that rewards users with 'aura points' on a leaderboard for completing real-world, off-phone challenges with peers and partner brands \u2014 functionally mirrors NOMO's challenge/leaderboard/rewards model and targets the same 13+ audience."
+    },
+    {
+      "category": "School digital-wellness/social-media safety platform",
+      "confidence": "medium",
+      "name": "SmartSocial",
+      "reason": "Category mismatch \u2014 a school curriculum/safety provider, not a screen-time/focus app matching the Opal/Brick/app-block competitor bar.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://brandzaffair.com/publisher_article/school-district-partnership-to-support-student-safety-digital-wellness/",
+      "suggested_type": "Competitor",
+      "why_fits": "A digital wellness and social-media safety curriculum provider actively renewing district-level contracts (e.g., Santa Rosa County District Schools for 2026-27), competing directly in the same school/EdTech procurement channel NOMO is targeting for its 6-12 Education GTM vertical."
+    },
+    {
+      "category": "Screen-time reward / fintech app for teens",
+      "confidence": "high",
+      "name": "Dayo (Dayo Technologies Inc.)",
+      "reason": "Duplicate of kept Dayo candidate (same app/story).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.globenewswire.com/news-release/2026/01/29/3228666/0/en/dayo-app-replaces-screen-time-bans-with-financial-incentives-for-teens.html",
+      "suggested_type": "Competitor",
+      "why_fits": "Dayo rewards teens with cash for meeting screen time goals and has launched Dayo Deals, which lets parents fund a digital wallet that unlocks cash rewards when teens stay under agreed screen time limits, with brand gift-card redemptions via Starbucks, Adidas, and Amazon \u2014 a direct gamified screen-time-reduction competitor to NOMO targeting the same teen audience."
+    },
+    {
+      "category": "Screen-time reward app",
+      "confidence": "medium",
+      "name": "ScrollStash",
+      "reason": "Medium confidence with app-store-only sourcing and no press pickup; redundant with already-kept screen-time-reward competitors.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://apps.apple.com/dk/app/scrollstash-screen-time-cash/id6759926485",
+      "suggested_type": "Competitor",
+      "why_fits": "ScrollStash is a widget-based app where teens 13+ earn cash rewards for reducing time on apps like TikTok, Instagram, YouTube and Snap, using streak bonuses and guaranteed rewards \u2014 directly overlapping with NOMO's core gamified screen-time-reduction mechanic for the same teen demographic."
+    },
+    {
+      "category": "Insurance / payer digital-wellness distribution",
+      "confidence": "medium",
+      "name": "Sentara Health Plans",
+      "reason": "Stale 2024 press release; weak/indirect fit (partners with a different mental-health app, not a direct distribution analog for NOMO).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.businesswire.com/news/home/20240509178806/en/BeMe-Health-Launches-Teen-Mental-Health-Partnership-with-Sentara-Health-Plans",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Sentara Health Plans partnered with a teen digital health app to give over 20,000 teenage Medicaid members access to the platform, demonstrating the insurer-as-distribution-channel model for teen digital wellbeing products that fits NOMO's Insurance GTM vertical for embedding into employer-benefit and health-plan wellness programs."
+    },
+    {
+      "category": "School phone-restriction app / Education GTM",
+      "confidence": "high",
+      "name": "The Commons",
+      "reason": "Duplicate of kept The Commons App candidate (same company/story).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://www.wscuhsd.org/o/analy/article/3026572/",
+      "suggested_type": "Competitor",
+      "why_fits": "Privacy-first app being adopted by school districts (e.g., WSCUHSD, BSD7) as the required third-party tool for complying with phone-free policies like California's AB3216 \u2014 a direct rival for the same 6-12 Education procurement conversations NOMO is targeting."
+    },
+    {
+      "category": "Museum access for teens",
+      "confidence": "medium",
+      "name": "Phoenix Art Museum / The Steele Foundation",
+      "reason": "Medium confidence, redundant with existing museum-ticket reward partner (Fever), weak tradeable inventory (seasonal free-admission only).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://azparenting.com/free-youth-admission-to-phoenix-art-museum-this-december/",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "Foundation-funded program giving all under-18s free museum admission during key school-break windows, showing an active, renewable model (repeating in summer 2027) for teen museum access that NOMO could plug into as a low-cost ticket reward alongside its existing Fever/GetYourGuide museum offers."
+    },
+    {
+      "category": "Youth Sports & Athletic Leagues (registration platform)",
+      "confidence": "medium",
+      "name": "PlayMetrics",
+      "reason": "Medium confidence, redundant with higher-confidence TeamSnap youth-sports GTM candidate already kept.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://backpr.com/switch/sports-connect",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Little League and AYSO are both migrating their national registration infrastructure to PlayMetrics as Sports Connect is sunset, making PlayMetrics the emerging system-of-record across the exact large-roster leagues (Little League, AYSO) named as priority GTM targets for the Youth Sports vertical."
+    },
+    {
+      "category": "Museum rewards/passport program",
+      "confidence": "medium",
+      "name": "Peoria Riverfront Museum Achievement Passport",
+      "reason": "Medium confidence, single small-market museum program, redundant with existing museum reward category (Fever).",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://peoriariverfrontmuseum.org/plan-your-visit/achievement-passport",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "This museum runs a free points-based Achievement Passport where visitors earn rewards and enter prize drawings (e.g., a family trip), demonstrating a tradeable, teen-accessible reward inventory model that fits NOMO's museum/city-pass style partner category and isn't yet in NOMO's partner list."
+    },
+    {
+      "category": "Museum/city cultural pass with points-based loyalty rewards",
+      "confidence": "medium",
+      "name": "STAMP (Greater Philadelphia Cultural Alliance Teen Pass)",
+      "reason": "Medium confidence, redundant with kept TeenTix candidate and existing museum/ticket reward categories; thin differentiation.",
+      "region": "US",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://philaculture.org/about-us/press-room/news/stamp-signs-up-over-11000-philly-teens-in-year-1-plans-to-launch-second-year-with-dance-party-additional-museums-and-loyalty-rewards/",
+      "suggested_type": "Rewards partner prospect",
+      "why_fits": "STAMP signed up over 11,000 Philadelphia teens and is rolling out a loyalty program where museum visits earn points redeemable for prizes like t-shirts and gift cards, fitting the museum-ticket/city-pass style tradeable reward inventory NOMO already sources (e.g., Fever, GetYourGuide) but for a new city market."
+    },
+    {
+      "category": "Telco \u2014 youth digital-wellness distribution program",
+      "confidence": "medium",
+      "name": "Rogers Communications \u2013 'Screen Break' program",
+      "reason": "Medium confidence, exploratory-only region (Canada/Other), redundant with higher-priority Verizon/Rebel Telecom telecom-wellness GTM candidates already kept.",
+      "region": "Other",
+      "reject_count": 0,
+      "shown_count": 0,
+      "source_url": "https://about.rogers.com/news-ideas/rogers-launches-five-year-50-million-national-program-to-help-youth-balance-screen-time/",
+      "suggested_type": "GTM partner prospect",
+      "why_fits": "Rogers launched a five-year, $50 million national program in January 2026 dedicated to helping youth balance screen time, including an in-school program featuring pro athletes and grants to youth organizations (YMCA as first national partner) \u2014 demonstrating a major telco actively building the exact kind of in-school/youth-org screen-time distribution infrastructure that fits NOMO's Telco & MVNO GTM vertical (Leo) as a potential embedded-offering or co-marketing partner."
+    }
+  ],
+  "tracking_counts": {
+    "competitors": 5,
+    "gtm_prospects": 0,
+    "partner_prospects": 0
+  }
+}

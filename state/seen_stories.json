@@ -1,30 +1,25 @@
 {
-  "last_success": "2026-12-08T03:01:25.188769+00:00",
+  "last_success": "2026-12-11T06:37:28.027246+00:00",
   "seen_stories": {
+    "025e09dc781e52b7": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-11",
+      "headline": "UK confirms under-16 social media ban, regulations laid before Parliament"
+    },
     "0327231ae71a211b": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-04",
       "headline": "Could the UK's Under-16 Social Media Ban Backfire? Early Australia Data Raises Enforcement Doubts"
     },
-    "0419d62e11a7e9f2": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-24",
-      "headline": "Australia's under-16 social media ban: five platforms still under eSafety investigation nearly a year in"
-    },
-    "05fdbf47a7a2151e": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-24",
-      "headline": "Rhode Island AG sues TikTok over alleged addictive design and deceptive child-safety claims"
+    "042fb6c4b462341f": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-11",
+      "headline": "Australia's Under-16 Social Media Ban Cut Accounts But Not Usage, UK Now Expands Crackdown to 200 Platforms"
     },
     "0666bbeaa8342400": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-01",
       "headline": "X Introduces Parental Controls for Teenage Users, Adds Screen-Time and Content Restrictions"
-    },
-    "08e6b37caccf5577": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Abington schools are now discouraging screen use, but not banning it"
     },
     "0d87ad8af95b1113": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -46,15 +41,15 @@
       "first_seen": "2026-12-04",
       "headline": "New study challenges 'teen social media panic' narrative on self-esteem and socializing"
     },
-    "204df960574d70e9": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-24",
-      "headline": "Ofcom publishes rapid assessment on age assurance to underpin UK's forthcoming under-16 social media ban"
-    },
     "252653e5a4b4ebe6": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-01",
       "headline": "California School District Sues Meta, Snap, TikTok and Google Under RICO Law Over Teen Addiction"
+    },
+    "25ca84a87a0bf0ab": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-11",
+      "headline": "UK to enforce under-16 social media ban from May 2027"
     },
     "261f1324dc8d4eca": {
       "entity_or_topic": "OPAL",
@@ -66,16 +61,6 @@
       "first_seen": "2026-12-08",
       "headline": "UK confirms design-based test, Ofcom fines up to \u00a318m or 10% of global revenue for under-16 ban"
     },
-    "2987e29c78a118f1": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-26",
-      "headline": "Rhode Island becomes latest state to sue TikTok over child safety and data harms"
-    },
-    "2c5006e50e629ae9": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-24",
-      "headline": "Almost $1bn raised in FinTech deals in strong week for investment"
-    },
     "3463408a920ba46d": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-08",
@@ -86,45 +71,70 @@
       "first_seen": "2026-12-08",
       "headline": "UK lays regulations in Parliament barring under-16s from social media accounts starting 26 May 2027"
     },
-    "587faa39fba6eb94": {
+    "38ebdaceb06379d5": {
       "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Screening, searching and confiscating powers in schools (UK phone-ban guidance)"
+      "first_seen": "2026-12-11",
+      "headline": "Iowa school districts join nationwide lawsuit against Meta, TikTok, Snapchat and YouTube over youth addiction"
+    },
+    "4267237f66e7620c": {
+      "entity_or_topic": "BRICK",
+      "first_seen": "2026-12-11",
+      "headline": "Brick turns willpower into a gesture: walk over, tap, and your phone gets boring"
+    },
+    "443b390e71d4ea05": {
+      "entity_or_topic": "BRICK",
+      "first_seen": "2026-12-11",
+      "headline": "How Brick, a Tech Detox Tool, Turned Unpaid Shout-Outs From Conan O'Brien and Bowen Yang Into a Real Growth Engine"
     },
     "6171c724e0cfab54": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-04",
       "headline": "Massachusetts lawmakers reach deal on school cellphone ban and under-14 social media restrictions"
     },
+    "6e7a7a8fd72b30b2": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-11",
+      "headline": "Marshalltown school district joins nationwide social media lawsuit against Meta, TikTok and YouTube"
+    },
     "7303583c8fa614d9": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-08",
       "headline": "Ofcom secures Meta commitment to hide UK teens' connection lists amid anti-grooming push"
     },
-    "7660bbb2a8661a29": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Indiana Sued Over Social Media Age Verification Law"
+    "800a1f854db69ef4": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-11",
+      "headline": "Meta petitions Florida Supreme Court to block youth-harm consumer protection suit"
+    },
+    "84fa644f4f6b47e3": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-11",
+      "headline": "Meta deletes 1.5m underage Australian accounts as UK promises 'stricter' social media ban"
     },
     "87baaeb9f11c281f": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-01",
       "headline": "Australia's eSafety Commissioner Keeps Five Investigations Open on Meta, TikTok, Snap, YouTube Over Under-16 Ban"
     },
+    "8b71b00712ac2d72": {
+      "entity_or_topic": "OPAL",
+      "first_seen": "2026-12-11",
+      "headline": "Opal iOS Release Notes - Tuesday, December 8 (v4.27): Redesigned Rules Tab, New Brain Games, Spanish (LatAm) Localization"
+    },
     "8de7690596e86fc8": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-08",
       "headline": "Big tech sues Vermont over law designed to protect kids' privacy on social media"
     },
-    "95fa89c67a5fc790": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Manitoba bans smart glasses and watches in classrooms"
-    },
-    "972eecc716af8d03": {
+    "939d4b4828331ce7": {
       "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-24",
-      "headline": "Bipartisan five-state coalition sues TikTok in state courts over harm to minors"
+      "first_seen": "2026-12-11",
+      "headline": "Big tech trade group sues Vermont over kids' privacy \"Kids Code\" law"
+    },
+    "97da5b3088b781c2": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-11",
+      "headline": "New Meta class action alleges Facebook evaded under-13 age detection to harvest children's data"
     },
     "9860be5099512e8e": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -136,40 +146,30 @@
       "first_seen": "2026-12-04",
       "headline": "UK Commons Library updates briefing on under-16 social media ban implementation"
     },
-    "9b8e178b7c5c7db3": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Australia passes law forcing internet platforms to take down harmful content"
-    },
-    "a161005fa996ff55": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-24",
-      "headline": "Hyatt & Delta SkyMiles Partnership Launches First Benefits"
-    },
     "a188e5de5fc32767": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-08",
       "headline": "Australia's under-16 social media ban nears first anniversary with enforcement questions unresolved"
     },
-    "ac896e50b3fb5f81": {
-      "entity_or_topic": "Litigation against major platforms",
-      "first_seen": "2026-11-24",
-      "headline": "Oregon and Virginia AGs sue SpaceX/X over Grok-generated child sexual abuse material"
+    "aeccb79d43c7106b": {
+      "entity_or_topic": "OPAL",
+      "first_seen": "2026-12-11",
+      "headline": "Opal Android Release Notes - Thursday, December 10 (v4.23.0): Live Score/Screen Time Counters, Full App Usage Tracking"
     },
     "b323ed273dfcae94": {
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-04",
       "headline": "Minnesota's 'Stop Harms for Addictive Social Media Act' Takes Effect, Targeting TikTok's Teen Accounts"
     },
+    "b37c5d4b5545bfd9": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-11",
+      "headline": "Massachusetts lawmakers advance compromise bill: school cellphone ban plus under-14 social media restriction via self-attestation"
+    },
     "b51a9b598392d6c8": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-04",
       "headline": "Three state AG lawsuits against Musk's Grok filed within nine days over child sexual abuse material and kids' data"
-    },
-    "b5a3835d5711369a": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "Under-16 social media ban: five tech giants still under investigation nearly a year on"
     },
     "bc09373c532cb51f": {
       "entity_or_topic": "Litigation against major platforms",
@@ -181,20 +181,15 @@
       "first_seen": "2026-12-04",
       "headline": "Onpoint Raises Fresh Friends-and-Family Round to Expand Rewards Ecosystem"
     },
-    "c7eef478ff8ee6fa": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-26",
-      "headline": "Nine Illinois Residents Sue Meta, TikTok, Snapchat and YouTube Over Teen Addiction Design"
+    "cd9d5005a484a60d": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-11",
+      "headline": "Australia's under-16 social media ban: kids' access rising on 8 of 10 restricted platforms"
     },
     "dac804a7c8ab6268": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-01",
       "headline": "Thanksgiving Week Brings Wave of US Lawsuits Hitting Disney, Walmart, Gas Chains and Social Platforms; Privacy Regulators Coordinate"
-    },
-    "e1f47374d450ee99": {
-      "entity_or_topic": "Rewards and loyalty funding",
-      "first_seen": "2026-11-26",
-      "headline": "New Teen Social Media Addiction Lawsuit Filed as MDL Claims Pass 4,300"
     },
     "e36dd05d751659a7": {
       "entity_or_topic": "Youth social media policy and regulation",
@@ -220,11 +215,6 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-04",
       "headline": "UK government weighs stronger regulator powers over harmful content as officials say platforms aren't deterred"
-    },
-    "f93fd5c55cc48224": {
-      "entity_or_topic": "Youth social media policy and regulation",
-      "first_seen": "2026-11-26",
-      "headline": "NetChoice Sues Over NY Teen Social Media Restriction Law"
     }
   }
 }

@@ -1,6 +1,11 @@
 {
-  "last_success": "2026-12-11T06:37:28.027246+00:00",
+  "last_success": "2026-12-15T10:48:21.209634+00:00",
   "seen_stories": {
+    "01419ff54f0c5bd9": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-15",
+      "headline": "Britain's draft under-16 social media ban stops at the login screen"
+    },
     "025e09dc781e52b7": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-11",
@@ -40,6 +45,11 @@
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-04",
       "headline": "New study challenges 'teen social media panic' narrative on self-esteem and socializing"
+    },
+    "176b821d853b3a9f": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-15",
+      "headline": "California social media warning-label law survives early court challenge"
     },
     "252653e5a4b4ebe6": {
       "entity_or_topic": "Litigation against major platforms",
@@ -86,10 +96,25 @@
       "first_seen": "2026-12-11",
       "headline": "How Brick, a Tech Detox Tool, Turned Unpaid Shout-Outs From Conan O'Brien and Bowen Yang Into a Real Growth Engine"
     },
+    "487f9835ead2e204": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-15",
+      "headline": "Australia issues first-ever fine against TikTok for under-16 social media ban non-compliance"
+    },
     "6171c724e0cfab54": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-04",
       "headline": "Massachusetts lawmakers reach deal on school cellphone ban and under-14 social media restrictions"
+    },
+    "67ed583f06133f87": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-15",
+      "headline": "It's official: The UK's social media ban takes shape (Ofcom draft guidance consultation opens)"
+    },
+    "6c3ecef6df3ab81e": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-15",
+      "headline": "Australia's one-year under-16 social media ban review: accounts cut, but usage barely changed"
     },
     "6e7a7a8fd72b30b2": {
       "entity_or_topic": "Rewards and loyalty funding",
@@ -100,6 +125,16 @@
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-08",
       "headline": "Ofcom secures Meta commitment to hide UK teens' connection lists amid anti-grooming push"
+    },
+    "74c84b2f324ab716": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-15",
+      "headline": "UK confirms under-16 social media ban details, stricter than Australia's model"
+    },
+    "7fc694c29c2046ad": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-15",
+      "headline": "Australia Escalates Enforcement of Under-16 Social Media Ban With Heavier Fines"
     },
     "800a1f854db69ef4": {
       "entity_or_topic": "Litigation against major platforms",
@@ -115,6 +150,11 @@
       "entity_or_topic": "Rewards and loyalty funding",
       "first_seen": "2026-12-01",
       "headline": "Australia's eSafety Commissioner Keeps Five Investigations Open on Meta, TikTok, Snap, YouTube Over Under-16 Ban"
+    },
+    "8b1e30db4721d910": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-15",
+      "headline": "Australia's teen social media ban shows limited behavioral impact one year in; TikTok fined for non-compliance"
     },
     "8b71b00712ac2d72": {
       "entity_or_topic": "OPAL",
@@ -146,6 +186,11 @@
       "first_seen": "2026-12-04",
       "headline": "UK Commons Library updates briefing on under-16 social media ban implementation"
     },
+    "9b2d49c894c84aba": {
+      "entity_or_topic": "Litigation against major platforms",
+      "first_seen": "2026-12-15",
+      "headline": "States begin closed-door deliberations on spending Meta's $17.1B youth-harm settlement"
+    },
     "a188e5de5fc32767": {
       "entity_or_topic": "Youth social media policy and regulation",
       "first_seen": "2026-12-08",
@@ -166,10 +211,20 @@
       "first_seen": "2026-12-11",
       "headline": "Massachusetts lawmakers advance compromise bill: school cellphone ban plus under-14 social media restriction via self-attestation"
     },
+    "b482249e8787b3fe": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-15",
+      "headline": "Meta's California teen-feed lawsuit narrows to addictive-design rules, leaves age-verification mandate standing"
+    },
     "b51a9b598392d6c8": {
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-04",
       "headline": "Three state AG lawsuits against Musk's Grok filed within nine days over child sexual abuse material and kids' data"
+    },
+    "b9990dc97908b6b4": {
+      "entity_or_topic": "Rewards and loyalty funding",
+      "first_seen": "2026-12-15",
+      "headline": "UK confirms under-16 social media ban will take effect May 2027, backs Ofcom with \u00a320m enforcement funding"
     },
     "bc09373c532cb51f": {
       "entity_or_topic": "Litigation against major platforms",
@@ -185,6 +240,11 @@
       "entity_or_topic": "Litigation against major platforms",
       "first_seen": "2026-12-11",
       "headline": "Australia's under-16 social media ban: kids' access rising on 8 of 10 restricted platforms"
+    },
+    "dab4c8c4fdd4ded5": {
+      "entity_or_topic": "Youth social media policy and regulation",
+      "first_seen": "2026-12-15",
+      "headline": "Jackson Madison County School Board Authorizes Lawsuit Against Meta, TikTok and YouTube"
     },
     "dac804a7c8ab6268": {
       "entity_or_topic": "Litigation against major platforms",
